@@ -1,0 +1,8 @@
+carrier_code,carrier_name,carrier_type,modes,lanes,rate_basis,base_rate_eur,on_time_base_pct,payment_terms_days
+CR-RNT,Rápido Norte Transportes Lda.,road_domestic,road,PT-NORTE;PT-CENTRO;PT-AML,pallet,44,95.5,30
+CR-ENC,Transportes Encosta do Sol Lda.,road_domestic,road,PT-AML;PT-ALENT;PT-ALGARVE;PT-CENTRO,pallet,48,93.5,30
+CR-IBX,Ibérica Express Logística S.L.,road_international,road,ES,truck,980,96.0,45
+CR-ATL,Atlântida Navegação e Trânsitos Lda.,sea_forwarder,sea,PT-ACORES;PT-MADEIRA;AO-LAD;MZ-MPM;CV-RAI;US;CN,container,0,91.0,30
+CR-MAR,Mar Alto Shipping Agency Lda.,sea_forwarder,sea,US;CN,container,0,90.0,30
+CR-AER,Aerocarga Porto Lda.,air_forwarder,air,US,kg,0,96.5,30
+CR-EUR,Rota Europa Transportes S.A.,road_international,road,DE;NL;FR;BE;IT;PL;SE;ES,pallet,0,94.0,30

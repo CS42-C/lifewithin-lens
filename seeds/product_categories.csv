@@ -1,0 +1,10 @@
+category_code,name_en,name_pt,product_group,sales_account,inventory_account,storage,hs_code,duty_rate_pct,duty_suspended_until,origin_us,origin_cn,origin_eu,gross_margin_pct,avg_line_value_eur,kg_per_line,mix_pub,mix_prv,mix_aca,mix_exp
+CON-PIP,Pipette tips and liquid handling consumables,Pontas de pipeta e consumíveis de manuseamento de líquidos,consumables,7111,3211,ambient,3926.90,6.5,2026-06-30,0.15,0.45,0.40,19,55,1.2,0.14,0.12,0.18,0.12
+CON-TUB,Tubes plates and sample containers,Tubos placas e recipientes de amostras,consumables,7111,3211,ambient,3926.90,6.5,,0.10,0.50,0.40,18,48,1.5,0.14,0.16,0.12,0.12
+CON-GLV,Gloves and protective equipment,Luvas e equipamento de proteção,consumables,7111,3211,ambient,4015.19,2.7,,0.00,0.70,0.30,8,60,3.0,0.12,0.10,0.07,0.16
+CON-GLS,Laboratory glassware,Material de vidro de laboratório,consumables,7111,3211,ambient,7017.90,3.0,,0.00,0.30,0.70,16,45,2.5,0.04,0.03,0.10,0.06
+REA-IVD,Diagnostic reagents (2 to 8 C),Reagentes de diagnóstico (2 a 8 C),reagents,7112,3212,cold,3822.19,0.0,,0.45,0.00,0.55,22,140,0.8,0.30,0.34,0.05,0.26
+REA-MOL,Molecular biology kits (frozen),Kits de biologia molecular (congelados),reagents,7112,3212,frozen,3822.19,0.0,,0.65,0.00,0.35,24,210,0.6,0.06,0.10,0.20,0.02
+REA-CHE,Fine chemicals for laboratory use,Químicos finos para uso laboratorial,reagents,7112,3212,ambient,2933.99,6.5,2026-06-30,0.30,0.40,0.30,20,90,1.8,0.04,0.03,0.16,0.06
+INS-ANL,Analysers and diagnostic instruments,Analisadores e instrumentos de diagnóstico,instruments,7113,3213,ambient,9027.89,0.0,,0.55,0.00,0.45,10,6500,45,0.12,0.08,0.04,0.14
+INS-SML,Centrifuges and small laboratory equipment,Centrífugas e pequeno equipamento de laboratório,instruments,7113,3213,ambient,8421.19,1.7,,0.20,0.35,0.45,13,850,9,0.04,0.04,0.08,0.06

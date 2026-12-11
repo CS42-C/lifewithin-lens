@@ -1,0 +1,20 @@
+supplier_code,supplier_name,supplier_type,account_code,cost_centre_team,frequency,monthly_amount_eur,growth_fy2026_pct,payment_terms_days,note_en
+SP-RENT-MAI,Quinta do Lidador Imobiliária S.A.,landlord,6261,MAI-FAC-WPL,monthly,96000,2.0,0,Maia campus lease (simplified as rent)
+SP-RENT-MAT,Leça Logistics Park S.A.,landlord,6261,MAT-OPS-LDR,monthly,158000,2.0,0,Matosinhos warehouse lease (simplified as rent)
+SP-ELEC,Energia Atlântica Comercializadora S.A.,utility,6241,MAI-FAC-WPL,monthly,84000,4.0,30,Split 1:2 between Maia and Matosinhos; cold rooms add load in summer
+SP-SEC,Vigilância Norte Segurança Lda.,services,6223,MAI-FAC-WPL,monthly,19000,3.0,30,Both sites
+SP-CLEAN,Brilho Total Limpezas Lda.,services,6267,MAI-FAC-WPL,monthly,23000,3.0,30,Both sites
+SP-MAINT,Técnica Frio e Movimentação Lda.,services,6226,MAT-OPS-ENG,monthly,31000,2.5,30,Material handling and cold room maintenance; S12 emergency repair in August 2026
+SP-INS,Seguradora Ponte Nova S.A.,insurance,6263,MAI-FIN-CTL,quarterly,62000,3.0,15,Property stock and liability insurance
+SP-TELCO,Rede Litoral Comunicações S.A.,telecom,6262,MAI-ITS-SD,monthly,12500,1.0,30,
+SP-SOFT,Cumulus Software Ireland Ltd.,software,6268,MAI-ITS-ERP,monthly,88000,6.0,30,ERP WMS and productivity licences
+SP-AUDIT,Revisores Associados SROC Lda.,professional,6224,MAI-FIN-CTL,quarterly,14000,3.0,30,Statutory audit
+SP-LEGAL,Almeida Prates e Associados Sociedade de Advogados,professional,6224,MAI-PEO-CNS,monthly,8500,0.0,30,External counsel
+SP-CONSULT,Vector Advisory Lda.,professional,6221,MAI-GBS-PEX,monthly,21000,0.0,30,Process and automation consulting
+SP-ADV,Agência Prisma Comunicação Lda.,services,6222,MAI-COM-MKT,monthly,15500,5.0,30,Trade shows and digital marketing
+SP-FUEL,Combustíveis do Douro S.A.,utility,6242,MAT-OPS-LDR,monthly,6200,2.0,30,Yard vehicles
+SP-TOOLS,Ferramentas Industriais Leixões Lda.,services,6231,MAT-OPS-ENG,monthly,5400,2.0,30,
+SP-AGENCY,Talento Flexível Trabalho Temporário S.A.,agency,6212,MAT-OPS-LDR,monthly,0,0.0,30,Amount follows agency hours worked (EUR 15.40 an hour FY2025 and 16.20 FY2026)
+SP-BROKER,Despachos Leixões Representação Aduaneira Lda.,customs_broker,6221,MAT-CUS-CUS,monthly,0,0.0,15,Licensed customs representative; amount follows declarations lodged
+SP-GRP-ROY,LifeWithin Group N.V.,group,6227,MAI-EXE-BRD,monthly,0,0,30,Trademark and distribution licence royalty: 2% of product sales of the month
+SP-GRP-MGT,LifeWithin Group N.V.,group,6227,MAI-EXE-BRD,monthly,520000,3.0,30,Group management fee (category management and central functions)

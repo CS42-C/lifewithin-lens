@@ -1,0 +1,6 @@
+service_code,team_code,name_en,name_pt,driver_en,driver_pt,unit_rate_eur,customer_entity
+SVC-LOG-01,MAT-INB-RCV,Inbound receiving,Receção de mercadoria,pallet received,palete rececionada,6.00,ES01
+SVC-LOG-02,MAT-STO-PUT,Storage,Armazenagem,pallet position month,posição de palete por mês,9.50,ES01
+SVC-LOG-03,MAT-PCK-PIC,Picking,Picking,order line picked,linha de encomenda preparada,0.55,ES01
+SVC-LOG-04,MAT-PCK-PAC,Packing and labelling,Embalagem e etiquetagem,order packed,encomenda embalada,1.20,ES01
+SVC-LOG-05,MAT-DSP-DSP,Dispatch to Spain,Expedição para Espanha,truck load dispatched,carga expedida,45.00,ES01

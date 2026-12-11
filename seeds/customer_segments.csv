@@ -1,0 +1,5 @@
+segment_code,name_en,name_pt,revenue_share_fy2025,customers,payment_terms_days,base_payment_delay_days,avg_order_value_eur,share_edi,share_portal,receivable_account,growth_fy2026_pct
+PUB,Public hospitals,Hospitais públicos,0.52,70,60,35,6000,0.55,0.25,2111,3.0
+PRV,Private laboratories,Laboratórios privados,0.30,420,45,8,2400,0.35,0.45,2112,5.5
+ACA,Academic and research,Académico e investigação,0.11,150,60,20,2600,0.10,0.50,2112,4.0
+EXP,Export markets,Mercados de exportação,0.07,36,30,12,14000,0.00,0.20,2113,8.0

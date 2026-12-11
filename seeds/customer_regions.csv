@@ -1,0 +1,11 @@
+region_code,segment_scope,weight,transit_days,delivery_mode
+PT-NORTE,domestic,0.36,1,road
+PT-CENTRO,domestic,0.20,1,road
+PT-AML,domestic,0.30,1,road
+PT-ALENT,domestic,0.05,2,road
+PT-ALGARVE,domestic,0.04,2,road
+PT-ACORES,domestic,0.025,6,sea
+PT-MADEIRA,domestic,0.025,5,sea
+AO-LAD,export,0.50,24,sea
+MZ-MPM,export,0.30,32,sea
+CV-RAI,export,0.20,12,sea
