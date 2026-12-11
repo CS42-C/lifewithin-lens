@@ -1,0 +1,21 @@
+# Generated data is never committed (anchored at the root so app/src/data stays visible)
+/data/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# Node and Observable Framework (from M5)
+node_modules/
+app/dist/
+app/src/.observablehq/cache/
+
+# Local and OS files
+.env
+.DS_Store
+Thumbs.db
+
+# Team packs (may contain demo-mode person data)
+/reports/
