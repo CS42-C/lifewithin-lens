@@ -1,0 +1,24 @@
+course_code,name_en,name_pt,category,audience_type,audience_list,hours,recurrence_months,delivery,available_from
+TRN-COC,Code of conduct and anti-bribery,Código de conduta e anticorrupção,mandatory,all,,1.5,12,e-learning,2015-01-01
+TRN-GDPR,Data protection essentials,Proteção de dados essencial,mandatory,all,,1,12,e-learning,2015-01-01
+TRN-CYB,Cyber security awareness,Sensibilização para cibersegurança,mandatory,all,,1,12,e-learning,2015-01-01
+TRN-HS,Health and safety induction,Acolhimento em segurança e saúde,mandatory,all,,2,24,classroom,2015-01-01
+TRN-GDP,Good distribution practice,Boas práticas de distribuição,mandatory,area,logistics,3,12,classroom,2015-01-01
+TRN-FLT,Forklift and reach truck licence,Licença de empilhador e retrátil,role,families,WH_RECEIVING;WH_PUTAWAY;WH_DISPATCH;WH_COLD;WH_RETURNS,16,36,classroom,2015-01-01
+TRN-CLD,Cold chain handling,Manuseamento em cadeia de frio,role,families,WH_COLD;WH_RECEIVING;WH_QC;QUALITY,4,24,classroom,2015-01-01
+TRN-DG,Dangerous goods awareness,Sensibilização para mercadorias perigosas,role,families,WH_DISPATCH;CUSTOMS_OPS;EXPORT_DOCS;SCM_TRANSPORT;WH_DOCK,6,24,classroom,2015-01-01
+TRN-ERP,ERP navigation fundamentals,Fundamentos de navegação no ERP,role,track,office,6,0,e-learning,2015-01-01
+TRN-XLS,Advanced Excel,Excel avançado,role,track,office,8,0,classroom,2015-01-01
+TRN-PBI,Power BI for analysts,Power BI para analistas,role,families,FPA;CONTROLLING;R2R_REP;IT_DATA;GBS_PEX;GBS_LEAD,12,0,classroom,2015-01-01
+TRN-LEAN,Lean and process improvement,Lean e melhoria de processos,role,area,services_centre,8,0,classroom,2015-01-01
+TRN-INC,Incoterms and international trade,Incoterms e comércio internacional,role,families,SCM_TRADE;CUSTOMS_OPS;EXPORT_DOCS;SCM_TRANSPORT;P2P_PURCH;COMMERCIAL,6,0,classroom,2015-01-01
+TRN-HSC,Tariff classification workshop,Workshop de classificação pautal,role,families,SCM_TRADE;CUSTOMS_OPS;EXPORT_DOCS,8,24,classroom,2015-01-01
+TRN-VAT,EU VAT and Intrastat update,Atualização de IVA europeu e Intrastat,role,families,R2R_TAX;R2R_GL;P2P_AP;O2C_BILLING,4,12,e-learning,2015-01-01
+TRN-IFRS,IFRS 16 and lease accounting,IFRS 16 e contabilização de locações,role,families,R2R_FA;R2R_GL;R2R_REP;CONTROLLING,6,0,classroom,2015-01-01
+TRN-NEG,Negotiation skills,Técnicas de negociação,role,families,COMMERCIAL;P2P_PURCH;O2C_CREDIT,8,0,classroom,2015-01-01
+TRN-CSR,Customer service excellence,Excelência no serviço ao cliente,role,families,O2C_ORDER;O2C_COLL;IT_SD;P2P_PAY;H2R_ADMIN,6,0,classroom,2015-01-01
+TRN-AUT,Automation and RPA basics,Automação e RPA,role,families,GBS_PEX;IT_ERP;IT_DATA;P2P_AP;O2C_CASHAPP,10,0,e-learning,2015-01-01
+TRN-LEAD,Leadership essentials,Liderança essencial,leadership,leads,,16,0,classroom,2015-01-01
+TRN-COACH,Coaching conversations,Conversas de coaching,leadership,leads,,6,0,classroom,2015-01-01
+TRN-LANG,Language course,Curso de línguas,language,track,office,20,0,classroom,2015-01-01
+TRN-ACA,Learning academy pathway,Percurso da academia de formação,academy,area,services_centre,12,0,blended,2026-02-01

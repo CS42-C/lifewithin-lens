@@ -1,0 +1,9 @@
+team_code,metric_code,target,red_threshold,reason_en
+MAI-O2C-COLS,COL-DSO,85,105,Portfolio includes Portuguese and Italian public hospitals with structurally longer payment terms
+MAI-O2C-COLN,COL-DSO,55,70,Northern portfolio on 30 to 45 day terms
+MAI-O2C-ORDN,ORD-TOUCHLESS,75,60,Northern customers mostly order by EDI
+MAI-P2P-APN,AP-TOUCHLESS,75,60,Higher e-invoicing penetration in northern supplier base
+MAI-R2R-GLN,GL-CLOSE,3,5,Smaller ledgers with higher automation
+MAI-ITS-SD,ALL-FTR,92,85,Ticket reopen counts as rework and is structurally higher in a service desk
+MAT-CLD-CLD,ALL-ABS,4.5,6.5,Three-shift cold work with higher planned absence cover
+MAT-PCK-PIC,ALL-ATT,15,22,Picking roles use a higher share of fixed-term contracts

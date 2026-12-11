@@ -1,0 +1,82 @@
+account_code,name_pt,name_en,snc_class,statement,fpa_line,normal_balance,control_type
+111,Caixa,Cash on hand,1,BS,BS_CASH,D,
+1201,Depósitos à ordem EUR,Bank current accounts EUR,1,BS,BS_CASH,D,
+1202,Depósitos à ordem USD,Bank current accounts USD,1,BS,BS_CASH,D,
+2111,Clientes c/c nacionais públicos,Trade receivables domestic public,2,BS,BS_AR,D,AR
+2112,Clientes c/c nacionais privados,Trade receivables domestic private,2,BS,BS_AR,D,AR
+2113,Clientes c/c exportação,Trade receivables export,2,BS,BS_AR,D,AR
+2114,Clientes c/c empresas do grupo,Trade receivables group entities,2,BS,BS_AR,D,AR
+2191,Perdas por imparidade acumuladas em clientes,Allowance for doubtful receivables,2,BS,BS_AR,C,
+2211,Fornecedores c/c nacionais,Trade payables domestic,2,BS,BS_AP,C,AP
+2212,Fornecedores c/c União Europeia,Trade payables EU,2,BS,BS_AP,C,AP
+2213,Fornecedores c/c países terceiros,Trade payables non-EU,2,BS,BS_AP,C,AP
+2214,Fornecedores c/c empresas do grupo,Trade payables group entities,2,BS,BS_AP,C,AP
+2251,Faturas em receção e conferência,Goods received not invoiced,2,BS,BS_OTH_L,C,GRIR
+2311,Remunerações a pagar,Salaries payable,2,BS,BS_EMP,C,PAYROLL
+2411,Imposto sobre o rendimento estimado,Corporate income tax payable,2,BS,BS_TAX,C,
+2421,Retenções de IRS,Personal income tax withheld,2,BS,BS_TAX,C,
+2432,IVA dedutível,Input VAT,2,BS,BS_TAX,D,
+2433,IVA liquidado,Output VAT,2,BS,BS_TAX,C,
+2451,Segurança Social,Social security payable,2,BS,BS_TAX,C,
+2481,Direitos aduaneiros e IVA na importação a pagar,Customs duty and import VAT payable,2,BS,BS_TAX,C,
+2721,Devedores por acréscimos de rendimentos,Accrued income,2,BS,BS_OTH_A,D,
+2722,Credores por acréscimos de gastos,Accrued expenses,2,BS,BS_OTH_L,C,
+2781,Cash pooling com empresas do grupo,Group cash pool,2,BS,BS_OTH_A,D,
+3211,Mercadorias consumíveis de laboratório,Inventory laboratory consumables,3,BS,BS_INV,D,INV
+3212,Mercadorias reagentes de diagnóstico,Inventory diagnostic reagents,3,BS,BS_INV,D,INV
+3213,Mercadorias instrumentos,Inventory instruments,3,BS,BS_INV,D,INV
+3291,Perdas por imparidade acumuladas em mercadorias,Inventory impairment allowance,3,BS,BS_INV,C,
+4331,Equipamento básico de armazém,Warehouse equipment,4,BS,BS_FA,D,FA
+4341,Equipamento de transporte,Transport equipment,4,BS,BS_FA,D,FA
+4351,Equipamento administrativo,Office equipment,4,BS,BS_FA,D,FA
+4381,Depreciações acumuladas,Accumulated depreciation,4,BS,BS_FA,C,FA
+4421,Programas de computador,Software,4,BS,BS_FA,D,FA
+51,Capital subscrito,Share capital,5,BS,BS_EQ,C,
+56,Resultados transitados,Retained earnings,5,BS,BS_EQ,C,
+6111,CMVMC custo de compra,COGS purchase cost,6,PL,COGS_PUR,D,
+6112,CMVMC direitos aduaneiros,COGS customs duties,6,PL,COGS_DUTY,D,
+6113,CMVMC fretes de compra,COGS inbound freight,6,PL,COGS_FRT_IN,D,
+6211,Subcontratos transporte de distribuição,Subcontracted distribution transport,6,PL,OPEX_LOG,D,
+6212,Subcontratos trabalho temporário,Agency labour,6,PL,OPEX_PERS,D,
+6221,Trabalhos especializados,Specialised services,6,PL,OPEX_PROF,D,
+6222,Publicidade e propaganda,Advertising,6,PL,OPEX_OTH,D,
+6223,Vigilância e segurança,Security services,6,PL,OPEX_FAC,D,
+6224,Honorários,Professional fees,6,PL,OPEX_PROF,D,
+6226,Conservação e reparação,Maintenance and repairs,6,PL,OPEX_FAC,D,
+6227,Royalties e taxas de gestão do grupo,Group royalties and management fees,6,PL,OPEX_GRP,D,
+6231,Ferramentas e utensílios,Tools and small equipment,6,PL,OPEX_OTH,D,
+6241,Eletricidade,Electricity,6,PL,OPEX_FAC,D,
+6242,Combustíveis,Fuel,6,PL,OPEX_LOG,D,
+6251,Deslocações e estadas,Travel and accommodation,6,PL,OPEX_TRV,D,
+6253,Transportes de mercadorias,Outbound carriage,6,PL,OPEX_LOG,D,
+6261,Rendas e alugueres,Rent and leases,6,PL,OPEX_FAC,D,
+6262,Comunicação,Communications,6,PL,OPEX_IT,D,
+6263,Seguros,Insurance,6,PL,OPEX_OTH,D,
+6267,Limpeza higiene e conforto,Cleaning and hygiene,6,PL,OPEX_FAC,D,
+6268,Licenças de software,Software licences,6,PL,OPEX_IT,D,
+6321,Remunerações do pessoal ordenados,Salaries,6,PL,OPEX_PERS,D,PAYROLL
+6322,Remunerações do pessoal subsídios de férias e de Natal,Holiday and Christmas allowances,6,PL,OPEX_PERS,D,PAYROLL
+6323,Remunerações do pessoal trabalho suplementar,Overtime,6,PL,OPEX_PERS,D,PAYROLL
+6351,Encargos sobre remunerações,Employer social security,6,PL,OPEX_PERS,D,PAYROLL
+6361,Seguros de acidentes no trabalho,Workplace accident insurance,6,PL,OPEX_PERS,D,PAYROLL
+6381,Formação,Training,6,PL,OPEX_PERS,D,
+6421,Depreciações de ativos fixos tangíveis,Depreciation of tangible assets,6,PL,DA,D,
+6431,Amortizações de ativos intangíveis,Amortisation of intangible assets,6,PL,DA,D,
+6511,Imparidade de dívidas a receber,Bad debt expense,6,PL,OPEX_OTH,D,
+6521,Imparidade e abates de inventários,Inventory impairment and write-offs,6,PL,COGS_PROV,D,
+6811,Impostos e taxas,Taxes and levies,6,PL,OPEX_OTH,D,
+6863,Diferenças de câmbio desfavoráveis,Foreign exchange losses,6,PL,FIN,D,
+6911,Juros suportados,Interest expense,6,PL,FIN,D,
+7111,Vendas de consumíveis de laboratório,Sales laboratory consumables,7,PL,REV_PROD,C,
+7112,Vendas de reagentes de diagnóstico,Sales diagnostic reagents,7,PL,REV_PROD,C,
+7113,Vendas de instrumentos,Sales instruments,7,PL,REV_PROD,C,
+7181,Descontos e rappel sobre vendas,Sales discounts and rebates,7,PL,REV_PROD,D,
+7211,Prestações de serviços a empresas do grupo,Services income from group entities,7,PL,REV_SVC,C,
+7212,Prestações de serviços logísticos a empresas do grupo,Logistics services income from group entities,7,PL,REV_SVC,C,
+7821,Descontos de pronto pagamento obtidos,Early payment discounts received,7,PL,FIN,C,
+7863,Diferenças de câmbio favoráveis,Foreign exchange gains,7,PL,FIN,C,
+7888,Outros rendimentos,Other operating income,7,PL,REV_OTH,C,
+7911,Juros obtidos,Interest income,7,PL,FIN,C,
+8121,Imposto estimado para o período,Income tax for the period,8,PL,TAX_IT,D,
+9101,Imputação interna de serviços débito,Internal service charges received,9,MGMT,ALLOC,D,
+9102,Imputação interna de serviços crédito,Internal service charges recovered,9,MGMT,ALLOC,C,

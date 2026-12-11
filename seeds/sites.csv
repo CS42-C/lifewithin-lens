@@ -1,0 +1,3 @@
+site_code,entity_code,name_en,name_pt,site_type,municipality,district,opened,lat,lon,floors,floor_width_m,floor_depth_m,headcount_target
+MAI,PT01,LifeWithin Maia Campus,Campus LifeWithin Maia,services_and_head_office,Maia,Porto,2008-03-01,41.2357,-8.6199,3,84,40,400
+MAT,PT01,LifeWithin Matosinhos Logistics Platform,Plataforma Logística LifeWithin Matosinhos,logistics_platform,Matosinhos,Porto,2012-05-01,41.2240,-8.6640,1,160,90,200

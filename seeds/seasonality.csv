@@ -1,0 +1,13 @@
+month,rev_public,rev_private,rev_academic,rev_export,warehouse_volume,services_volume,absence_factor,allowance_month,note_en
+1,0.85,0.95,0.75,0.90,0.92,1.06,1.25,0,Public and academic budgets not yet released; year-end close peak in the services centre; winter illness
+2,0.95,0.98,0.90,0.95,0.96,1.00,1.20,0,Recovery from January
+3,1.02,1.02,1.00,1.00,1.02,1.02,1.00,0,Quarter end
+4,0.98,1.00,1.00,1.00,0.98,0.98,0.95,0,Easter week
+5,1.02,1.03,1.05,1.05,1.03,1.00,0.90,0,
+6,1.00,1.00,1.00,1.00,1.00,1.03,0.90,1,Half-year close; holiday allowance paid with June salaries
+7,1.00,1.02,0.85,1.00,1.00,0.98,1.00,0,Universities slow down
+8,0.82,0.78,0.60,0.85,0.80,0.88,0.85,0,Portuguese and French summer slowdown
+9,1.05,1.04,1.20,1.05,1.05,1.00,0.95,0,Academic year starts
+10,1.05,1.05,1.15,1.05,1.06,1.02,1.00,0,
+11,1.06,1.08,1.10,1.05,1.07,1.02,1.10,1,Christmas allowance paid with November salaries
+12,1.20,1.15,1.40,1.05,1.10,1.08,1.15,0,Public and academic year-end budget spend

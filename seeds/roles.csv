@@ -1,0 +1,16 @@
+role_code,track,level_order,is_lead,title_pattern_en,title_pattern_pt,grade
+OF-ASC,office,1,0,{noun} Associate,Associado(a) de {noun},G2
+OF-ANL,office,2,0,{noun} Analyst,Analista de {noun},G3
+OF-SNR,office,3,0,Senior {noun} Analyst,Analista Sénior de {noun},G4
+OF-EXP,office,4,0,{noun} Expert,Especialista de {noun},G5
+OF-LEAD,office,5,1,{noun} Team Lead,Team Lead de {noun},G5
+OF-SLEAD,office,6,1,{noun} Senior Team Lead,Senior Team Lead de {noun},G6
+OF-HEAD,office,7,1,{room_title},{room_title},G7
+WH-OP,warehouse,1,0,{noun} Operator,Operador(a) de {noun},G1
+WH-SOP,warehouse,2,0,Senior {noun} Operator,Operador(a) Sénior de {noun},G2
+WH-TL,warehouse,3,1,{noun} Shift Leader,Chefe de Turno de {noun},G3
+WH-SUP,warehouse,4,1,{noun} Supervisor,Supervisor(a) de {noun},G4
+WH-HEAD,warehouse,6,1,{room_title},{room_title},G6
+DIR,leadership,8,1,{room_title},{room_title},G8
+CD,leadership,9,1,{room_title},{room_title},G9
+MD,leadership,9,1,{room_title},{room_title},G9

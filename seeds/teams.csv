@@ -1,0 +1,70 @@
+team_code,room_code,name_en,name_pt,role_noun_en,role_noun_pt,headcount,family,track,shift_pattern,delivery_model,scope,desk_countries,is_home_team
+MAI-EXE-BRD,MAI-EXE,Country Management,Direção-Geral,Executive Office,Direção-Geral,5,EXEC,leadership,office,retained,pt,PT,1
+MAI-COM-HOS,MAI-COM,Hospital Accounts,Contas Hospitalares,Hospital Accounts,Contas Hospitalares,10,COMMERCIAL,office,office,retained,pt,PT,1
+MAI-COM-LAB,MAI-COM,Private Laboratories,Laboratórios Privados,Laboratory Accounts,Contas de Laboratórios,8,COMMERCIAL,office,office,retained,pt,PT,0
+MAI-COM-ACA,MAI-COM,Academic and Research,Académico e Investigação,Academic Accounts,Contas Académicas,6,COMMERCIAL,office,office,retained,pt,PT,0
+MAI-COM-EXP,MAI-COM,Export Markets,Mercados de Exportação,Export Sales,Vendas de Exportação,4,COMMERCIAL,office,office,retained,pt,PT,0
+MAI-COM-MKT,MAI-COM,Marketing and Product Management,Marketing e Gestão de Produto,Marketing,Marketing,6,MARKETING,office,office,retained,pt,PT,0
+MAI-FIN-FPA,MAI-FIN,FP&A,FP&A,FP&A,FP&A,6,FPA,office,office,retained,pt,PT,1
+MAI-FIN-CTL,MAI-FIN,Country Controlling,Controlo de Gestão,Controlling,Controlo de Gestão,4,CONTROLLING,office,office,retained,pt,PT,0
+MAI-PEO-HRBP,MAI-PEO,HR Business Partners,HR Business Partners,HR Business Partnering,HR Business Partnering,4,HRBP,office,office,retained,pt,PT,1
+MAI-PEO-CNS,MAI-PEO,Legal Counsel,Assessoria Jurídica,Legal Counsel,Assessoria Jurídica,2,COUNSEL,office,office,retained,pt,PT,0
+MAI-FAC-WPL,MAI-FAC,Workplace and Facilities,Instalações e Serviços Gerais,Workplace,Instalações,5,FACILITIES,office,office,retained,pt,PT,1
+MAI-GBS-LDR,MAI-GBS,Centre Leadership and Governance,Direção e Governação do Centro,Service Governance,Governação de Serviços,4,GBS_LEAD,leadership,office,services_centre,group,PT,1
+MAI-GBS-PEX,MAI-GBS,Process Excellence and Automation,Excelência de Processos e Automação,Process Excellence,Excelência de Processos,6,GBS_PEX,office,office,services_centre,group,PT,0
+MAI-O2C-ORDS,MAI-O2C,Order Management South,Gestão de Encomendas Sul,Order Management,Gestão de Encomendas,12,O2C_ORDER,office,office,services_centre,group,PT;ES;IT,1
+MAI-O2C-ORDN,MAI-O2C,Order Management North,Gestão de Encomendas Norte,Order Management,Gestão de Encomendas,12,O2C_ORDER,office,office,services_centre,group,FR;BE;NL;DE;PL;SE,0
+MAI-O2C-BIL,MAI-O2C,Billing and Credit Notes,Faturação e Notas de Crédito,Billing,Faturação,10,O2C_BILLING,office,office,services_centre,group,PT;ES;FR;DE,0
+MAI-O2C-CAP,MAI-O2C,Cash Application,Aplicação de Recebimentos,Cash Application,Aplicação de Recebimentos,8,O2C_CASHAPP,office,office,services_centre,group,PT,0
+MAI-O2C-COLS,MAI-O2C,Collections South,Cobranças Sul,Collections,Cobranças,10,O2C_COLL,office,office,services_centre,group,PT;ES;IT,0
+MAI-O2C-COLN,MAI-O2C,Collections North,Cobranças Norte,Collections,Cobranças,10,O2C_COLL,office,office,services_centre,group,FR;BE;NL;DE;PL;SE,0
+MAI-O2C-CRD,MAI-O2C,Credit and Disputes,Crédito e Disputas,Credit and Disputes,Crédito e Disputas,8,O2C_CREDIT,office,office,services_centre,group,PT;ES;FR,0
+MAI-P2P-PO,MAI-P2P,Purchasing Operations,Operações de Compras,Purchasing,Compras,12,P2P_PURCH,office,office,services_centre,group,PT;ES;DE,1
+MAI-P2P-SOB,MAI-P2P,Supplier Onboarding,Integração de Fornecedores,Supplier Onboarding,Integração de Fornecedores,6,P2P_ONBOARD,office,office,services_centre,group,PT,0
+MAI-P2P-APS,MAI-P2P,Accounts Payable South,Contas a Pagar Sul,Accounts Payable,Contas a Pagar,14,P2P_AP,office,office,services_centre,group,PT;ES;IT,0
+MAI-P2P-APN,MAI-P2P,Accounts Payable North,Contas a Pagar Norte,Accounts Payable,Contas a Pagar,14,P2P_AP,office,office,services_centre,group,FR;BE;NL;DE;PL;SE,0
+MAI-P2P-TE,MAI-P2P,Travel and Expenses,Despesas de Deslocação,Travel and Expenses,Despesas de Deslocação,6,P2P_TE,office,office,services_centre,group,PT,0
+MAI-P2P-PAY,MAI-P2P,Payments and Supplier Helpdesk,Pagamentos e Apoio a Fornecedores,Payments,Pagamentos,8,P2P_PAY,office,office,services_centre,group,PT;FR;DE,0
+MAI-TRE-CSH,MAI-TRE,Cash and Bank,Caixa e Bancos,Treasury,Tesouraria,6,TRE,office,office,services_centre,group,PT,1
+MAI-TRE-PRC,MAI-TRE,Payment Runs and Controls,Execução e Controlo de Pagamentos,Payment Controls,Controlo de Pagamentos,4,TRE,office,office,services_centre,group,PT,0
+MAI-LEG-CON,MAI-LEG,Contract Management,Gestão de Contratos,Contract Management,Gestão de Contratos,8,LEG_CONTRACT,office,office,services_centre,group,PT;ES;FR,1
+MAI-LEG-TND,MAI-LEG,Tender Support,Apoio a Concursos,Tender Support,Apoio a Concursos,6,LEG_TENDER,office,office,services_centre,group,PT;ES;IT,0
+MAI-LEG-REG,MAI-LEG,Regulatory Affairs,Assuntos Regulamentares,Regulatory Affairs,Assuntos Regulamentares,4,LEG_REG,office,office,services_centre,group,PT,0
+MAI-R2R-GLS,MAI-R2R,General Ledger and Close South,Contabilidade Geral e Fecho Sul,General Ledger,Contabilidade Geral,12,R2R_GL,office,office,services_centre,group,PT;ES;IT,1
+MAI-R2R-GLN,MAI-R2R,General Ledger and Close North,Contabilidade Geral e Fecho Norte,General Ledger,Contabilidade Geral,12,R2R_GL,office,office,services_centre,group,FR;BE;NL;DE;PL;SE,0
+MAI-R2R-ICO,MAI-R2R,Intercompany,Intragrupo,Intercompany Accounting,Contabilidade Intragrupo,7,R2R_ICO,office,office,services_centre,group,PT,0
+MAI-R2R-FA,MAI-R2R,Fixed Assets and Leases,Ativos Fixos e Locações,Fixed Assets,Ativos Fixos,6,R2R_FA,office,office,services_centre,group,PT,0
+MAI-R2R-REP,MAI-R2R,Group Reporting,Reporte de Grupo,Reporting,Reporte,8,R2R_REP,office,office,services_centre,group,PT,0
+MAI-R2R-TAX,MAI-R2R,Indirect Tax and Intrastat,Impostos Indiretos e Intrastat,Indirect Tax,Impostos Indiretos,7,R2R_TAX,office,office,services_centre,group,PT;ES;FR;DE,0
+MAI-H2R-PRLS,MAI-H2R,Payroll South,Processamento Salarial Sul,Payroll,Processamento Salarial,10,H2R_PAYROLL,office,office,services_centre,group,PT;ES;IT,1
+MAI-H2R-PRLN,MAI-H2R,Payroll North,Processamento Salarial Norte,Payroll,Processamento Salarial,10,H2R_PAYROLL,office,office,services_centre,group,FR;BE;NL;DE;PL;SE,0
+MAI-H2R-HRA,MAI-H2R,HR Administration,Administração de Pessoal,HR Administration,Administração de Pessoal,10,H2R_ADMIN,office,office,services_centre,group,PT;ES;FR,0
+MAI-H2R-REC,MAI-H2R,Recruitment Sourcing,Recrutamento,Recruitment,Recrutamento,6,H2R_RECRUIT,office,office,services_centre,group,PT;ES,0
+MAI-H2R-ONB,MAI-H2R,Onboarding and Learning Administration,Acolhimento e Gestão da Formação,Onboarding,Acolhimento,4,H2R_ONBOARD,office,office,services_centre,group,PT,0
+MAI-MDM-CUS,MAI-MDM,Customer Master Data,Dados Mestre de Clientes,Customer Data,Dados de Clientes,7,MDM,office,office,services_centre,group,PT,1
+MAI-MDM-SUP,MAI-MDM,Supplier Master Data,Dados Mestre de Fornecedores,Supplier Data,Dados de Fornecedores,6,MDM,office,office,services_centre,group,PT,0
+MAI-MDM-MAT,MAI-MDM,Material Master Data,Dados Mestre de Materiais,Material Data,Dados de Materiais,7,MDM,office,office,services_centre,group,PT,0
+MAI-ITS-SD,MAI-ITS,Service Desk,Service Desk,Service Desk,Service Desk,16,IT_SD,office,office,services_centre,group,PT;ES;FR;DE;IT,1
+MAI-ITS-IAM,MAI-ITS,Identity and Access Management,Gestão de Identidades e Acessos,Access Management,Gestão de Acessos,6,IT_IAM,office,office,services_centre,group,PT,0
+MAI-ITS-ERP,MAI-ITS,ERP Application Support,Suporte Aplicacional ERP,ERP Support,Suporte ERP,10,IT_ERP,office,office,services_centre,group,PT,0
+MAI-ITS-DAT,MAI-ITS,Data and BI Platform,Plataforma de Dados e BI,Data Engineering,Engenharia de Dados,8,IT_DATA,office,office,services_centre,group,PT,0
+MAI-SCM-TRP,MAI-SCM,Transport Planning,Planeamento de Transportes,Transport Planning,Planeamento de Transportes,7,SCM_TRANSPORT,office,office,services_centre,group,PT;ES;FR,1
+MAI-SCM-FRA,MAI-SCM,Freight Audit,Auditoria de Fretes,Freight Audit,Auditoria de Fretes,5,SCM_FREIGHT_AUDIT,office,office,services_centre,group,PT,0
+MAI-SCM-TCD,MAI-SCM,Trade Compliance Desk,Desk de Conformidade Aduaneira,Trade Compliance,Conformidade Aduaneira,8,SCM_TRADE,office,office,services_centre,group,PT;ES;DE,0
+MAT-OPS-LDR,MAT-OPS,Platform Leadership,Direção da Plataforma,Operations Management,Gestão de Operações,4,SITE_LEAD,leadership,office,logistics,iberia_atlantic,PT,1
+MAT-OPS-ENG,MAT-OPS,Maintenance and Engineering,Manutenção e Engenharia,Maintenance,Manutenção,10,MAINT,warehouse,2shift,logistics,iberia_atlantic,PT,0
+MAT-OPS-HSE,MAT-OPS,Health Safety and Environment,Segurança Saúde e Ambiente,HSE,SSA,4,HSE,office,office,logistics,iberia_atlantic,PT,0
+MAT-OPS-QRA,MAT-OPS,Quality and GDP Compliance,Qualidade e Boas Práticas de Distribuição,Quality,Qualidade,6,QUALITY,office,office,logistics,iberia_atlantic,PT,0
+MAT-INB-RCV,MAT-INB,Receiving,Receção de Mercadoria,Receiving,Receção,18,WH_RECEIVING,warehouse,2shift,logistics,iberia_atlantic,PT,1
+MAT-INB-QC,MAT-INB,Quality Control and Quarantine,Controlo de Qualidade e Quarentena,Quality Control,Controlo de Qualidade,8,WH_QC,office,office,logistics,iberia_atlantic,PT,0
+MAT-CUS-CUS,MAT-CUS,Customs Operations,Operações Aduaneiras,Customs,Alfândega,7,CUSTOMS_OPS,office,office,logistics,iberia_atlantic,PT,1
+MAT-CUS-EXD,MAT-CUS,Export Documentation,Documentação de Exportação,Export Documentation,Documentação de Exportação,5,EXPORT_DOCS,office,office,logistics,iberia_atlantic,PT,0
+MAT-PLN-PLN,MAT-PLN,Demand and Supply Planning,Planeamento da Procura e do Abastecimento,Planning,Planeamento,8,PLANNING,office,office,logistics,iberia_atlantic,PT,1
+MAT-STO-PUT,MAT-STO,Putaway and Replenishment,Arrumação e Reposição,Putaway,Arrumação,16,WH_PUTAWAY,warehouse,2shift,logistics,iberia_atlantic,PT,1
+MAT-STO-INV,MAT-STO,Inventory Control,Controlo de Inventário,Inventory Control,Controlo de Inventário,8,WH_INVENTORY,office,office,logistics,iberia_atlantic,PT,0
+MAT-PCK-PIC,MAT-PCK,Picking,Picking,Picking,Picking,42,WH_PICK,warehouse,2shift,logistics,iberia_atlantic,PT,1
+MAT-PCK-PAC,MAT-PCK,Packing and Labelling,Embalagem e Etiquetagem,Packing,Embalagem,22,WH_PACK,warehouse,2shift,logistics,iberia_atlantic,PT,0
+MAT-CLD-CLD,MAT-CLD,Cold Chain Operations,Operações de Cadeia de Frio,Cold Chain,Cadeia de Frio,10,WH_COLD,warehouse,3shift,logistics,iberia_atlantic,PT,1
+MAT-RET-RET,MAT-RET,Returns and Recalls,Devoluções e Recolhas,Returns,Devoluções,8,WH_RETURNS,warehouse,day,logistics,iberia_atlantic,PT,1
+MAT-DSP-DSP,MAT-DSP,Dispatch and Loading,Expedição e Carga,Dispatch,Expedição,16,WH_DISPATCH,warehouse,2shift,logistics,iberia_atlantic,PT,1
+MAT-DSP-DCK,MAT-DSP,Dock and Carrier Coordination,Coordenação de Cais e Transportadoras,Dock Coordination,Coordenação de Cais,8,WH_DOCK,office,office,logistics,iberia_atlantic,PT,0

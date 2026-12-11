@@ -1,0 +1,189 @@
+metric_code,family,name_en,name_pt,definition_en,unit,direction,target,red_threshold,headline,decimals
+ALL-HC,ALL,Headcount fill rate,Taxa de preenchimento de quadro,Active FTE as a share of planned FTE at month end,pct,higher,98,92,0,1
+ALL-ABS,ALL,Absence rate,Taxa de absentismo,Unplanned absence hours as a share of contracted hours,pct,lower,3.5,5.5,0,1
+ALL-ATT,ALL,Attrition rate,Taxa de rotatividade,Leavers in the last 12 months as a share of average headcount,pct,lower,10,18,0,1
+ALL-TRN,ALL,Training hours per FTE,Horas de formação por FTE,Training hours in the last 12 months per FTE,hours,higher,20,10,0,0
+ALL-FTR,ALL,First time right,Primeira vez certo,Work items completed without rework as a share of all items,pct,higher,97,93,0,1
+ALL-PRD,ALL,Productivity vs standard,Produtividade face ao padrão,Earned standard minutes as a share of worked minutes,pct,higher,100,85,0,0
+ALL-CVB,ALL,Cost variance to budget,Desvio de custo face ao orçamento,Actual cost minus budget as a share of budget (positive is overspend),pct,lower,0,5,0,1
+EXE-EBITDA,EXEC,EBITDA margin,Margem EBITDA,EBITDA as a share of total revenue,pct,higher,9,6,1,1
+EXE-REV,EXEC,Revenue vs budget,Receita face ao orçamento,Year to date revenue as a share of year to date budget,pct,higher,100,95,0,1
+EXE-CCC,EXEC,Cash conversion cycle,Ciclo de conversão de caixa,DSO plus DIO minus DPO,days,lower,95,115,0,0
+COM-REV,COMMERCIAL,Revenue vs budget,Receita face ao orçamento,Team revenue as a share of budget,pct,higher,100,94,1,1
+COM-GM,COMMERCIAL,Gross margin,Margem bruta,Gross margin as a share of product sales,pct,higher,19.5,16,0,1
+COM-PIPE,COMMERCIAL,Pipeline coverage,Cobertura de pipeline,Weighted pipeline for the next quarter divided by the quarter target,ratio,higher,3,2,0,1
+COM-PRICE,COMMERCIAL,Price realisation,Realização de preço,Net price achieved as a share of list price after agreed discounts,pct,higher,100,97,0,1
+MKT-LEADS,MARKETING,Qualified leads,Leads qualificados,Marketing qualified leads in the month,count,higher,120,70,1,0
+MKT-LAUNCH,MARKETING,Launches on time,Lançamentos no prazo,Product launches delivered on the planned date,pct,higher,90,70,0,0
+MKT-CONV,MARKETING,Lead conversion,Conversão de leads,Qualified leads converted to opportunities,pct,higher,25,15,0,1
+FPA-ACC,FPA,Forecast accuracy,Precisão da previsão,One minus the absolute error of the full year EBITDA forecast against actual,pct,higher,97,92,1,1
+FPA-ONTIME,FPA,Forecast submitted on time,Previsão submetida no prazo,Forecast cycles submitted by the group deadline,pct,higher,100,95,0,0
+FPA-BIAS,FPA,Absolute forecast bias,Enviesamento absoluto da previsão,Average signed error of monthly forecasts in absolute terms,pct,lower,2,5,0,1
+CTL-PACK,CONTROLLING,Management pack working day,Dia útil do pack de gestão,Working day of the month the management pack is issued,wd,lower,5,7,1,0
+CTL-ADJ,CONTROLLING,Late adjustments,Ajustamentos tardios,Journal adjustments requested after the close cut off,count,lower,3,10,0,0
+CTL-CAPEX,CONTROLLING,Capex variance,Desvio de investimento,Capex spent against budget (positive is overspend),pct,lower,0,10,0,1
+HRBP-ENG,HRBP,Engagement score,Índice de envolvimento,Favourable answers in the annual engagement survey,pct,higher,75,65,1,0
+HRBP-EVAL,HRBP,Evaluations on time,Avaliações no prazo,Half year evaluations completed by the deadline,pct,higher,98,90,0,0
+HRBP-SUCC,HRBP,Successor coverage,Cobertura de sucessão,Critical roles with a ready successor,pct,higher,80,60,0,0
+CNS-LIT,COUNSEL,Open litigation,Litígios em curso,Open litigation matters at month end,count,lower,3,8,1,0
+CNS-ADV,COUNSEL,Advice within 5 days,Pareceres em 5 dias,Advice requests answered within 5 working days,pct,higher,90,75,0,0
+CNS-COMP,COUNSEL,Compliance training completion,Conclusão da formação de compliance,Employees with current compliance training,pct,higher,98,90,0,0
+FAC-REQ,FACILITIES,Requests closed in SLA,Pedidos fechados no SLA,Workplace requests closed within the agreed time,pct,higher,92,80,1,0
+FAC-ENERGY,FACILITIES,Energy cost per m2,Custo de energia por m2,Monthly energy cost divided by occupied floor area,eur,lower,2.1,2.8,0,2
+FAC-OCC,FACILITIES,Desk occupancy,Ocupação de postos,Average daily desk occupancy,pct,higher,70,50,0,0
+GBSL-SLA,GBS_LEAD,Services centre SLA attainment,Cumprimento de SLA do centro,Catalogue SLAs met in the month as a share of all SLAs measured,pct,higher,95,90,1,1
+GBSL-NPS,GBS_LEAD,Stakeholder NPS,NPS dos stakeholders,Net promoter score from entity stakeholders (quarterly),score,higher,30,10,0,0
+GBSL-CTS,GBS_LEAD,Cost to serve vs budget,Custo de servir face ao orçamento,Services centre cost against budget (positive is overspend),pct,lower,0,5,0,1
+PEX-AUTO,GBS_PEX,Hours automated,Horas automatizadas,Manual hours removed by automations live in the month,hours,higher,600,300,1,0
+PEX-PIPE,GBS_PEX,Automation delivery,Entrega de automações,Automations delivered as a share of the quarterly plan,pct,higher,80,60,0,0
+PEX-KAIZEN,GBS_PEX,Improvements implemented,Melhorias implementadas,Continuous improvement ideas implemented in the month,count,higher,8,3,0,0
+ORD-LT,O2C_ORDER,Order entry lead time,Tempo de registo de encomenda,Average hours from order receipt to order confirmed in ERP,hours,lower,4,8,1,1
+ORD-TOUCHLESS,O2C_ORDER,Touchless order rate,Encomendas sem intervenção,Orders received by EDI or portal and confirmed without manual touch,pct,higher,65,50,0,1
+ORD-ACC,O2C_ORDER,Order accuracy,Exatidão das encomendas,Orders confirmed without a later correction,pct,higher,99.5,98.5,0,1
+BIL-OT,O2C_BILLING,Invoices on time,Faturas no prazo,Invoices issued by the day after dispatch,pct,higher,98,95,1,1
+BIL-CN,O2C_BILLING,Credit note rate,Taxa de notas de crédito,Credit notes as a share of invoices issued,pct,lower,1.5,3,0,1
+BIL-EINV,O2C_BILLING,E-invoicing adoption,Adoção de faturação eletrónica,Invoices sent through e-invoicing channels,pct,higher,80,60,0,0
+CAP-AUTO,O2C_CASHAPP,Auto-match rate,Taxa de conciliação automática,Receipts matched to open items without manual work,pct,higher,85,70,1,1
+CAP-UNAPP,O2C_CASHAPP,Unapplied cash age,Antiguidade de recebimentos por aplicar,Average days that cash stays unapplied,days,lower,2,5,0,1
+CAP-SAMEDAY,O2C_CASHAPP,Same-day application,Aplicação no próprio dia,Receipts applied on the day of the bank statement,pct,higher,95,88,0,1
+COL-DSO,O2C_COLL,Days sales outstanding,Prazo médio de recebimentos,Trade receivables divided by the last 3 months of sales times 91,days,lower,75,95,1,0
+COL-OVD,O2C_COLL,Overdue share,Peso do vencido,Overdue receivables as a share of total receivables,pct,lower,20,30,0,1
+COL-CEI,O2C_COLL,Collection effectiveness,Eficácia de cobrança,Collected in the month as a share of collectable receivables,pct,higher,85,75,0,1
+CRD-DISP,O2C_CREDIT,Disputes resolved in 30 days,Disputas resolvidas em 30 dias,Customer disputes closed within 30 days of opening,pct,higher,85,70,1,0
+CRD-BLK,O2C_CREDIT,Orders on credit block,Encomendas bloqueadas por crédito,Orders held on credit block for more than 24 hours,count,lower,20,50,0,0
+CRD-BD,O2C_CREDIT,Bad debt ratio,Rácio de incobráveis,Bad debt expense as a share of revenue,pct,lower,0.2,0.5,0,2
+PO-COMPL,P2P_PURCH,PO compliance,Conformidade de encomendas de compra,Spend covered by a purchase order raised before the invoice,pct,higher,95,88,1,1
+PO-CYCLE,P2P_PURCH,Requisition to PO,Requisição a encomenda,Average hours from approved requisition to purchase order,hours,lower,24,48,0,0
+PO-LINES,P2P_PURCH,PO lines per FTE,Linhas de encomenda por FTE,Purchase order lines processed per FTE per day,count,higher,60,45,0,0
+SOB-CYCLE,P2P_ONBOARD,Onboarding cycle time,Tempo de integração,Average working days from request to supplier active,days,lower,5,10,1,1
+SOB-BACKLOG,P2P_ONBOARD,Onboarding backlog,Pendentes de integração,Open supplier onboarding requests at month end,count,lower,30,80,0,0
+SOB-QUAL,P2P_ONBOARD,Complete first time,Completo à primeira,Requests complete when first submitted,pct,higher,90,80,0,0
+AP-TOUCHLESS,P2P_AP,Touchless invoice rate,Faturas sem intervenção,Supplier invoices posted without manual touch,pct,higher,70,55,1,1
+AP-OTP,P2P_AP,On-time payment,Pagamento no prazo,Invoices paid on or before the due date,pct,higher,95,88,0,1
+AP-CYCLE,P2P_AP,Receipt to posting,Receção a contabilização,Average working days from invoice receipt to posting,days,lower,2,5,0,1
+AP-DISC,P2P_AP,Discounts captured,Descontos captados,Early payment discounts captured as a share of available,pct,higher,90,70,0,0
+TE-CYCLE,P2P_TE,Claim to reimbursement,Pedido a reembolso,Average working days from claim to reimbursement,days,lower,5,10,1,1
+TE-POLICY,P2P_TE,Policy breach rate,Taxa de incumprimento da política,Claims with a policy breach,pct,lower,2,5,0,1
+TE-AUTO,P2P_TE,Auto-audit rate,Taxa de auditoria automática,Claims cleared by automated audit rules,pct,higher,80,60,0,0
+PAY-RUN,P2P_PAY,Payment runs on schedule,Pagamentos no calendário,Payment runs executed on the scheduled day,pct,higher,100,98,1,0
+PAY-HELP,P2P_PAY,Supplier queries in 2 days,Pedidos de fornecedores em 2 dias,Supplier queries resolved within 2 working days,pct,higher,90,80,0,0
+PAY-DUP,P2P_PAY,Duplicate payments,Pagamentos duplicados,Duplicate payments detected after release,count,lower,0,3,0,0
+TRE-FCST,TRE,Cash forecast accuracy,Precisão da previsão de caixa,One minus the absolute error of the week ahead cash forecast,pct,higher,95,88,1,1
+TRE-RECON,TRE,Same-day bank reconciliation,Reconciliação bancária no dia,Bank accounts reconciled on the day,pct,higher,98,92,0,1
+TRE-STP,TRE,Straight-through payments,Pagamentos straight-through,Payments released without manual repair,pct,higher,95,88,0,1
+GL-CLOSE,R2R_GL,Close working day,Dia útil de fecho,Working day of the month the ledger is closed,wd,lower,4,6,1,0
+GL-ADJ,R2R_GL,Post-close adjustments,Ajustamentos pós-fecho,Adjustments posted after the ledger is closed,count,lower,5,15,0,0
+GL-RECON,R2R_GL,Reconciliations on time,Reconciliações no prazo,Balance sheet accounts reconciled by the deadline,pct,higher,98,90,0,1
+ICO-MATCH,R2R_ICO,Intercompany mismatch,Diferenças intragrupo,Unreconciled intercompany differences at close,eur_k,lower,50,250,1,0
+ICO-SETTLE,R2R_ICO,Settled in 30 days,Liquidado em 30 dias,Intercompany balances settled within 30 days,pct,higher,95,85,0,0
+ICO-DISP,R2R_ICO,Open intercompany disputes,Disputas intragrupo em aberto,Intercompany disputes open at month end,count,lower,3,10,0,0
+FA-CAPEX,R2R_FA,Capitalised in 30 days,Capitalizado em 30 dias,Assets capitalised within 30 days of go-live,pct,higher,95,85,1,0
+FA-TAG,R2R_FA,Asset register accuracy,Exatidão do registo de ativos,Assets found where the register says in the annual count,pct,higher,99,96,0,1
+FA-LEASE,R2R_FA,Leases recognised on time,Locações reconhecidas no prazo,New leases recognised in the month they start,pct,higher,100,95,0,0
+REP-ONTIME,R2R_REP,Reporting packs on time,Packs de reporte no prazo,Group reporting packs delivered by the deadline,pct,higher,100,95,1,0
+REP-QUAL,R2R_REP,Review points per pack,Pontos de revisão por pack,Average review points raised by group per pack,count,lower,3,8,0,1
+REP-FLASH,R2R_REP,Flash results working day,Dia útil dos resultados flash,Working day flash results are released,wd,lower,2,3,0,0
+TAX-VAT,R2R_TAX,VAT returns on time,Declarações de IVA no prazo,VAT returns filed by the statutory deadline,pct,higher,100,99,1,0
+TAX-INTRA,R2R_TAX,Intrastat on time,Intrastat no prazo,Intrastat declarations filed by the deadline,pct,higher,100,98,0,0
+TAX-ERR,R2R_TAX,Amended returns,Declarações de substituição,Returns amended after filing,count,lower,0,2,0,0
+PRL-ACC,H2R_PAYROLL,Payroll accuracy,Exatidão salarial,Payslips issued without a later correction,pct,higher,99.8,99.3,1,2
+PRL-OT,H2R_PAYROLL,Payroll on time,Salários no prazo,Payrolls paid on the contractual date,pct,higher,100,99,0,0
+PRL-QRY,H2R_PAYROLL,Queries per 100 payslips,Pedidos por 100 recibos,Employee payroll queries per 100 payslips,count,lower,2,5,0,1
+HRA-CYCLE,H2R_ADMIN,HR request cycle time,Tempo de pedidos de RH,Average working days to close an HR administration request,days,lower,3,7,1,1
+HRA-DATA,H2R_ADMIN,HR data accuracy,Exatidão dos dados de RH,Employee records passing the monthly data audit,pct,higher,99,96,0,1
+HRA-CSAT,H2R_ADMIN,Employee satisfaction,Satisfação dos colaboradores,Average rating of closed HR requests from 1 to 5,score,higher,4.3,3.8,0,1
+REC-TTH,H2R_RECRUIT,Time to hire,Tempo de contratação,Average calendar days from approved vacancy to accepted offer,days,lower,45,70,1,0
+REC-ACCEPT,H2R_RECRUIT,Offer acceptance,Aceitação de propostas,Offers accepted as a share of offers made,pct,higher,85,70,0,0
+REC-SHORT,H2R_RECRUIT,Shortlist in 10 days,Shortlist em 10 dias,Vacancies with a shortlist within 10 working days,pct,higher,85,65,0,0
+ONB-READY,H2R_ONBOARD,Day-one readiness,Prontidão no primeiro dia,New joiners with equipment and access on day one,pct,higher,95,85,1,0
+ONB-LMS,H2R_ONBOARD,Mandatory training completion,Conclusão da formação obrigatória,Mandatory courses completed within 30 days of joining,pct,higher,95,85,0,0
+ONB-90,H2R_ONBOARD,90-day retention,Retenção a 90 dias,New joiners still employed after 90 days,pct,higher,95,88,0,0
+SD-FCR,IT_SD,First contact resolution,Resolução no primeiro contacto,Tickets resolved by the service desk at first contact,pct,higher,75,60,1,1
+SD-P1,IT_SD,P1 resolved in 4 hours,P1 resolvidos em 4 horas,Priority 1 incidents resolved within 4 hours,pct,higher,95,85,0,0
+SD-CSAT,IT_SD,Ticket satisfaction,Satisfação com tickets,Average rating of closed tickets from 1 to 5,score,higher,4.4,3.9,0,1
+SD-BACKLOG,IT_SD,Aged ticket backlog,Tickets envelhecidos,Open tickets older than 5 working days,count,lower,40,120,0,0
+IAM-PROV,IT_IAM,Access in 1 day,Acessos em 1 dia,Access requests provisioned within 1 working day,pct,higher,90,75,1,0
+IAM-LEAVER,IT_IAM,Leaver access removed,Acessos de saídas removidos,Leaver accounts disabled on the last working day,pct,higher,99,95,0,0
+IAM-SOD,IT_IAM,Open SoD conflicts,Conflitos de segregação em aberto,Segregation of duties conflicts open at month end,count,lower,5,20,0,0
+ERP-AVAIL,IT_ERP,ERP availability,Disponibilidade do ERP,ERP availability in business hours,pct,higher,99.8,99,1,2
+ERP-INC,IT_ERP,Incidents per 1000 users,Incidentes por 1000 utilizadores,ERP incidents per 1000 named users,count,lower,20,40,0,0
+ERP-CHG,IT_ERP,Changes on time,Alterações no prazo,ERP change requests delivered by the agreed date,pct,higher,90,75,0,0
+DAT-REFRESH,IT_DATA,Data refresh success,Sucesso das atualizações de dados,Scheduled data refreshes completed successfully,pct,higher,99,95,1,1
+DAT-ADOPT,IT_DATA,Report adoption,Adoção de relatórios,Licensed users active on reports in the month,pct,higher,70,50,0,0
+DAT-REQ,IT_DATA,Data requests in SLA,Pedidos de dados no SLA,Data requests delivered within the agreed time,pct,higher,85,70,0,0
+CON-CYCLE,LEG_CONTRACT,Contract review cycle,Tempo de revisão de contratos,Average working days from request to reviewed contract,days,lower,7,15,1,1
+CON-TPL,LEG_CONTRACT,On standard template,Em minuta standard,Contracts signed on a standard template,pct,higher,80,65,0,0
+CON-EXP,LEG_CONTRACT,Renewals flagged early,Renovações sinalizadas,Expiring contracts flagged at least 90 days ahead,pct,higher,95,85,0,0
+TND-ONTIME,LEG_TENDER,Tenders submitted on time,Concursos submetidos no prazo,Tender submissions made by the deadline,pct,higher,100,95,1,0
+TND-WIN,LEG_TENDER,Tender win rate,Taxa de sucesso em concursos,Tenders awarded as a share of tenders decided,pct,higher,35,25,0,0
+TND-BACKLOG,LEG_TENDER,Tender review queue,Fila de revisão de concursos,Tender documents waiting for legal review at month end,count,lower,10,25,0,0
+REG-VIG,LEG_REG,Vigilance reports on time,Relatórios de vigilância no prazo,Vigilance reports submitted within the legal deadline,pct,higher,100,95,1,0
+REG-LABEL,LEG_REG,Labelling checks first time right,Verificações de rotulagem certas,Labelling checks passed without correction,pct,higher,97,92,0,0
+REG-REGIS,LEG_REG,Registrations current,Registos atualizados,Product registrations valid and current,pct,higher,100,98,0,0
+MDM-CYCLE,MDM,Request to live,Pedido a registo ativo,Average hours from request to record live,hours,lower,24,48,1,0
+MDM-DUP,MDM,Duplicates per 1000 records,Duplicados por 1000 registos,Duplicate records found per 1000 records,count,lower,2,6,0,1
+MDM-QUAL,MDM,Data quality score,Índice de qualidade de dados,Records passing all data quality rules,pct,higher,97,92,0,1
+MDM-BACKLOG,MDM,Open requests,Pedidos em aberto,Master data requests open at month end,count,lower,40,120,0,0
+TRP-OTD,SCM_TRANSPORT,Carrier on-time delivery,Entregas no prazo das transportadoras,Shipments delivered within the carrier promise,pct,higher,95,88,1,1
+TRP-COST,SCM_TRANSPORT,Freight cost per pallet,Custo de frete por palete,Outbound freight cost divided by pallets shipped,eur,lower,48,60,0,2
+TRP-UTIL,SCM_TRANSPORT,Load utilisation,Utilização de carga,Average truck fill against capacity,pct,higher,85,72,0,0
+FRA-AUDIT,SCM_FREIGHT_AUDIT,Audited before payment,Auditado antes do pagamento,Freight invoices audited before payment,pct,higher,98,90,1,1
+FRA-REC,SCM_FREIGHT_AUDIT,Recovered overcharges,Sobrecustos recuperados,Freight overcharges recovered in the month,eur_k,higher,25,10,0,1
+FRA-CYCLE,SCM_FREIGHT_AUDIT,Audit cycle time,Tempo de auditoria,Average working days to audit a freight invoice,days,lower,3,7,0,1
+TCD-CLASS,SCM_TRADE,Classification first time right,Classificação certa à primeira,Tariff classifications not changed after review or by customs,pct,higher,98,94,1,1
+TCD-HOLD,SCM_TRADE,Shipments held for documents,Remessas retidas por documentos,Shipments held because a trade document was missing or wrong,pct,lower,2,5,0,1
+TCD-CYCLE,SCM_TRADE,Compliance check cycle,Tempo de verificação,Average hours to complete a pre-clearance compliance check,hours,lower,8,24,0,0
+TCD-RELIEF,SCM_TRADE,Duty relief captured,Benefícios aduaneiros captados,Duty saved through preferential origin and suspensions,eur_k,higher,40,15,0,0
+SITE-COST,SITE_LEAD,Cost per order line,Custo por linha de encomenda,Platform operating cost divided by order lines shipped,eur,lower,1.9,2.4,1,2
+SITE-OTIF,SITE_LEAD,Site OTIF,OTIF da plataforma,Orders shipped complete and on time,pct,higher,95,88,0,1
+SITE-UTIL,SITE_LEAD,Capacity utilisation,Utilização da capacidade,Occupied pallet positions as a share of capacity,pct,lower,85,95,0,0
+MNT-MTBF,MAINT,Mean time between failures,Tempo médio entre avarias,Operating hours between failures of critical equipment,hours,higher,900,500,1,0
+MNT-PM,MAINT,Preventive maintenance done,Manutenção preventiva cumprida,Planned preventive tasks completed in the month,pct,higher,95,85,0,0
+MNT-DOWN,MAINT,Unplanned downtime,Paragens não planeadas,Hours of unplanned downtime of critical equipment,hours,lower,10,30,0,0
+HSE-LTIFR,HSE,Lost time injury frequency,Frequência de acidentes com baixa,Lost time injuries per million hours worked (rolling 12 months),ratio,lower,2,5,1,1
+HSE-NEAR,HSE,Near misses reported,Quase acidentes reportados,Near misses reported in the month,count,higher,20,8,0,0
+HSE-AUD,HSE,Audit actions on time,Ações de auditoria no prazo,Safety audit actions closed by the due date,pct,higher,90,75,0,0
+QRA-GDP,QUALITY,Open GDP findings,Constatações GDP em aberto,Good distribution practice audit findings still open,count,lower,3,8,1,0
+QRA-CAPA,QUALITY,CAPA on time,CAPA no prazo,Corrective and preventive actions closed by the due date,pct,higher,90,75,0,0
+QRA-COMPL,QUALITY,Complaints per 10000 lines,Reclamações por 10000 linhas,Customer quality complaints per 10000 lines shipped,count,lower,2,5,0,1
+RCV-DTS,WH_RECEIVING,Dock to stock,Cais a stock,Average hours from truck arrival to stock available,hours,lower,12,24,1,1
+RCV-ACC,WH_RECEIVING,Receiving accuracy,Exatidão da receção,Lines received without a quantity or item discrepancy,pct,higher,99.5,98.5,0,1
+RCV-LPH,WH_RECEIVING,Lines received per hour,Linhas recebidas por hora,Lines received per productive hour,count,higher,45,32,0,0
+QC-REL,WH_QC,QC release in 24 hours,Libertação de QC em 24 horas,Inbound lots released or rejected within 24 hours,pct,higher,95,85,1,0
+QC-NCR,WH_QC,Non-conformances per 1000 lines,Não conformidades por 1000 linhas,Inbound non-conformances per 1000 lines received,count,lower,2,5,0,1
+QC-QUAR,WH_QC,Quarantine stock value,Valor em quarentena,Stock value held in quarantine at month end,eur_k,lower,150,400,0,0
+PUT-PPH,WH_PUTAWAY,Pallets put away per hour,Paletes arrumadas por hora,Pallets put away per productive hour,count,higher,14,10,1,1
+PUT-ACC,WH_PUTAWAY,Location accuracy,Exatidão de localização,Pallets found in the system location at audit,pct,higher,99.7,99,0,1
+PUT-REPL,WH_PUTAWAY,Replenishment on time,Reposição no prazo,Pick face replenishments done before the pick face runs empty,pct,higher,97,90,0,0
+INV-ACC,WH_INVENTORY,Inventory record accuracy,Exatidão do inventário,Counted locations matching the system quantity,pct,higher,99.5,98.5,1,1
+INV-DIO,WH_INVENTORY,Days inventory outstanding,Dias de inventário,Inventory value divided by the last 3 months of cost of sales times 91,days,lower,55,70,0,0
+INV-OBS,WH_INVENTORY,Obsolete stock share,Peso do stock obsoleto,Stock with no movement for 12 months as a share of value,pct,lower,2,4,0,1
+INV-CC,WH_INVENTORY,Cycle count completion,Cumprimento das contagens cíclicas,Planned cycle counts completed in the month,pct,higher,98,90,0,0
+CLD-EXC,WH_COLD,Temperature excursions,Excursões de temperatura,Temperature excursions outside the validated range,count,lower,0,2,1,0
+CLD-UPT,WH_COLD,Cold room uptime,Disponibilidade das câmaras,Hours cold rooms run within range as a share of all hours,pct,higher,99.9,99.5,0,2
+CLD-WO,WH_COLD,Cold chain write-offs,Abates de cadeia de frio,Stock written off after temperature excursions,eur_k,lower,5,25,0,1
+PIC-LPH,WH_PICK,Lines picked per hour,Linhas por hora,Order lines picked per productive hour,count,higher,95,75,1,0
+PIC-ACC,WH_PICK,Pick accuracy,Exatidão de picking,Lines picked without error,pct,higher,99.8,99.3,0,2
+PIC-SAMEDAY,WH_PICK,Picked same day,Preparado no próprio dia,Orders released before cut off and picked the same day,pct,higher,97,90,0,1
+PAC-OPH,WH_PACK,Orders packed per hour,Encomendas embaladas por hora,Orders packed per productive hour,count,higher,28,20,1,0
+PAC-DMG,WH_PACK,Damage per 1000 orders,Danos por 1000 encomendas,Orders reported damaged per 1000 shipped,count,lower,0.5,1.5,0,2
+PAC-LABEL,WH_PACK,Labelling errors per 1000,Erros de etiquetagem por 1000,Labelling errors per 1000 parcels,count,lower,0.3,1,0,2
+DSP-OT,WH_DISPATCH,Dispatched on time,Expedido no prazo,Orders handed to the carrier by the planned time,pct,higher,98,93,1,1
+DSP-TURN,WH_DISPATCH,Truck turnaround,Rotação de camiões,Average minutes from truck at dock to departure,minutes,lower,45,75,0,0
+DSP-OTIF,WH_DISPATCH,OTIF to customer,OTIF ao cliente,Orders delivered complete and on the promised day,pct,higher,95,88,0,1
+DCK-SLOT,WH_DOCK,Dock slots kept,Janelas de cais cumpridas,Carrier arrivals within the booked slot,pct,higher,92,80,1,0
+DCK-WAIT,WH_DOCK,Carrier waiting time,Tempo de espera das transportadoras,Average minutes carriers wait before a dock is free,minutes,lower,30,60,0,0
+DCK-CLAIM,WH_DOCK,Carrier claims,Reclamações a transportadoras,Claims raised against carriers in the month,count,lower,2,6,0,0
+RET-CYCLE,WH_RETURNS,Return processing time,Tempo de tratamento de devoluções,Average working days from return received to credit decision,days,lower,3,7,1,1
+RET-RESTOCK,WH_RETURNS,Returns restocked,Devoluções repostas,Returned units put back to sellable stock,pct,higher,60,40,0,0
+RET-RECALL,WH_RETURNS,Recall executed in 48 hours,Recolha em 48 horas,Recall actions completed within 48 hours,pct,higher,100,95,0,0
+CUS-CLR,CUSTOMS_OPS,Import clearance time,Tempo de desalfandegamento,Average hours from arrival to customs release,hours,lower,24,48,1,0
+CUS-INSP,CUSTOMS_OPS,Physical inspection rate,Taxa de verificação física,Import declarations selected for physical inspection,pct,lower,3,7,0,1
+CUS-DEM,CUSTOMS_OPS,Demurrage and detention,Sobre-estadia e detenção,Demurrage and detention charges in the month,eur_k,lower,1,4,0,1
+CUS-ACC,CUSTOMS_OPS,Declaration data accuracy,Exatidão das declarações,Declarations lodged without a later amendment,pct,higher,99,96,0,1
+EXD-DOC,EXPORT_DOCS,Export documents first time right,Documentos de exportação certos,Export files complete at first submission,pct,higher,97,92,1,1
+EXD-EXIT,EXPORT_DOCS,Proof of exit in 90 days,Prova de saída em 90 dias,Exports with proof of exit obtained within 90 days,pct,higher,98,92,0,0
+EXD-CYCLE,EXPORT_DOCS,Export documentation cycle,Tempo de documentação de exportação,Average hours from order release to export documents ready,hours,lower,24,48,0,0
+PLN-FA,PLANNING,Forecast accuracy (SKU),Precisão da previsão por artigo,One minus the weighted absolute error of the monthly SKU forecast,pct,higher,80,70,1,1
+PLN-FILL,PLANNING,Fill rate,Taxa de serviço,Order lines served from stock at first attempt,pct,higher,97,92,0,1
+PLN-STOCKOUT,PLANNING,Stockout lines,Linhas em rutura,Order lines that hit a stockout in the month,count,lower,150,400,0,0

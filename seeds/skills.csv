@@ -1,0 +1,12 @@
+skill_code,name_en,name_pt,skill_group,audience_type,audience_list
+SK-ERP,ERP proficiency,Domínio do ERP,core,track,office;leadership
+SK-XLS,Excel and data handling,Excel e tratamento de dados,core,track,office;leadership
+SK-COM,Written and verbal communication,Comunicação escrita e oral,core,track,office;leadership
+SK-ENG,English,Inglês,language,track,office;leadership
+SK-PRB,Problem solving,Resolução de problemas,core,all,
+SK-WMS,WMS transactions and scanning,Transações e leitura no WMS,warehouse,track,warehouse
+SK-MHE,Material handling equipment,Equipamento de movimentação de cargas,warehouse,track,warehouse
+SK-SAF,Safety awareness,Consciência de segurança,warehouse,track,warehouse
+SK-GDP,Quality and good distribution practice,Qualidade e boas práticas de distribuição,warehouse,area,logistics
+SK-LEAD,People leadership,Liderança de pessoas,leadership,leads,
+SK-DOM,Domain expertise,Domínio técnico da função,domain,all,

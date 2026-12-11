@@ -1,0 +1,25 @@
+room_code,site_code,floor,name_en,name_pt,area,space_type,x,y,w,h,head_role,head_title_en,head_title_pt,reports_to_room
+MAI-EXE,MAI,0,Executive Office,Direção-Geral,head_office,office,2,2,14,16,MD,Country Managing Director,Diretor(a)-Geral,
+MAI-COM,MAI,0,Commercial,Comercial,head_office,office,16,2,42,16,DIR,Commercial Director,Diretor(a) Comercial,MAI-EXE
+MAI-FIN,MAI,0,Finance and Controlling,Finanças e Controlo de Gestão,head_office,office,58,2,24,16,DIR,Finance Director,Diretor(a) Financeiro(a),MAI-EXE
+MAI-PEO,MAI,0,People and Counsel,Pessoas e Assessoria Jurídica,head_office,office,2,22,18,16,OF-HEAD,Head of People and Counsel,Responsável de Pessoas e Assessoria Jurídica,MAI-EXE
+MAI-FAC,MAI,0,Workplace and Facilities,Instalações e Serviços Gerais,head_office,office,20,22,16,16,OF-SLEAD,Workplace Manager,Gestor(a) de Instalações,MAI-EXE
+MAI-GBS,MAI,1,Services Centre Leadership,Direção do Centro de Serviços,services_centre,office,48,2,20,16,CD,Services Centre Director,Diretor(a) do Centro de Serviços,
+MAI-O2C,MAI,1,Order to Cash,Order to Cash,services_centre,office,2,2,46,16,OF-HEAD,Head of Order to Cash,Responsável de Order to Cash,MAI-GBS
+MAI-TRE,MAI,1,Treasury Operations,Operações de Tesouraria,services_centre,office,68,2,14,16,OF-HEAD,Head of Treasury Operations,Responsável de Operações de Tesouraria,MAI-GBS
+MAI-P2P,MAI,1,Procure to Pay,Procure to Pay,services_centre,office,2,22,42,16,OF-HEAD,Head of Procure to Pay,Responsável de Procure to Pay,MAI-GBS
+MAI-LEG,MAI,1,Legal and Regulatory Services,Serviços Jurídicos e Regulamentares,services_centre,office,44,22,22,16,OF-HEAD,Head of Legal and Regulatory Services,Responsável de Serviços Jurídicos e Regulamentares,MAI-GBS
+MAI-R2R,MAI,2,Record to Report,Record to Report,services_centre,office,2,2,36,16,OF-HEAD,Head of Record to Report,Responsável de Record to Report,MAI-GBS
+MAI-H2R,MAI,2,Hire to Retire,Hire to Retire,services_centre,office,38,2,28,16,OF-HEAD,Head of Hire to Retire,Responsável de Hire to Retire,MAI-GBS
+MAI-MDM,MAI,2,Master Data,Dados Mestre,services_centre,office,66,2,16,16,OF-HEAD,Head of Master Data,Responsável de Dados Mestre,MAI-GBS
+MAI-ITS,MAI,2,IT Services,Serviços de TI,services_centre,office,2,22,30,16,OF-HEAD,Head of IT Services,Responsável de Serviços de TI,MAI-GBS
+MAI-SCM,MAI,2,Supply Chain Services,Serviços de Cadeia de Abastecimento,services_centre,office,32,22,22,16,OF-HEAD,Head of Supply Chain Services,Responsável de Serviços de Cadeia de Abastecimento,MAI-GBS
+MAT-OPS,MAT,0,Site Leadership and Support,Direção e Suporte da Plataforma,logistics,office,2,54,38,34,DIR,Logistics Platform Director,Diretor(a) da Plataforma Logística,MAI-EXE
+MAT-INB,MAT,0,Inbound,Receção,logistics,warehouse,2,2,38,30,WH-HEAD,Inbound Area Manager,Responsável de Área de Receção,MAT-OPS
+MAT-CUS,MAT,0,Customs and Export Office,Gabinete Aduaneiro e de Exportação,logistics,office,2,34,18,18,OF-HEAD,Head of Customs and Export,Responsável Aduaneiro e de Exportação,MAT-OPS
+MAT-PLN,MAT,0,Inventory Planning,Planeamento de Inventário,logistics,office,20,34,20,18,OF-HEAD,Head of Inventory Planning,Responsável de Planeamento de Inventário,MAT-OPS
+MAT-STO,MAT,0,Storage,Armazenagem,logistics,warehouse,42,2,66,56,WH-HEAD,Storage Area Manager,Responsável de Área de Armazenagem,MAT-OPS
+MAT-PCK,MAT,0,Picking and Packing,Picking e Embalagem,logistics,warehouse,42,60,66,28,WH-HEAD,Picking and Packing Area Manager,Responsável de Área de Picking e Embalagem,MAT-OPS
+MAT-CLD,MAT,0,Cold Rooms,Câmaras Frigoríficas,logistics,warehouse,110,2,24,28,WH-HEAD,Cold Chain Area Manager,Responsável de Cadeia de Frio,MAT-OPS
+MAT-RET,MAT,0,Returns and Recalls,Devoluções e Recolhas,logistics,warehouse,110,32,24,24,WH-HEAD,Returns Area Manager,Responsável de Devoluções,MAT-OPS
+MAT-DSP,MAT,0,Dispatch,Expedição,logistics,warehouse,136,2,22,86,WH-HEAD,Dispatch Area Manager,Responsável de Área de Expedição,MAT-OPS

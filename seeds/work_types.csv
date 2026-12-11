@@ -1,0 +1,59 @@
+family,work_type_code,name_en,name_pt,unit_en,std_min_simple,std_min_medium,std_min_complex,mix_simple,mix_medium,mix_complex
+EXEC,EXE-DEC,Management decisions and reviews,Decisões e revisões de gestão,review,30,90,240,0.30,0.45,0.25
+COMMERCIAL,COM-OPP,Opportunities and quotes,Oportunidades e propostas,quote,25,90,300,0.45,0.40,0.15
+MARKETING,MKT-CMP,Campaign and product tasks,Tarefas de campanha e produto,task,30,120,360,0.40,0.45,0.15
+FPA,FPA-ANL,Analysis and forecast tasks,Tarefas de análise e previsão,task,30,120,360,0.35,0.45,0.20
+CONTROLLING,CTL-REV,Controlling reviews,Revisões de controlo,review,20,75,240,0.40,0.45,0.15
+HRBP,HRBP-CASE,Business partnering cases,Casos de business partnering,case,30,120,300,0.35,0.45,0.20
+COUNSEL,CNS-ADV,Legal advice requests,Pedidos de parecer,request,45,180,480,0.30,0.45,0.25
+FACILITIES,FAC-REQ,Workplace requests,Pedidos de instalações,request,10,35,120,0.60,0.30,0.10
+GBS_LEAD,GBSL-GOV,Governance and service reviews,Governação e revisões de serviço,review,30,120,300,0.30,0.45,0.25
+GBS_PEX,PEX-AUT,Automation and improvement work,Trabalho de automação e melhoria,work item,60,240,720,0.30,0.45,0.25
+O2C_ORDER,ORD-ORD,Sales orders,Encomendas de venda,order,3,9,25,0.60,0.30,0.10
+O2C_BILLING,BIL-INV,Invoices and credit notes,Faturas e notas de crédito,document,1.5,6,20,0.70,0.22,0.08
+O2C_CASHAPP,CAP-RCP,Receipts applied,Recebimentos aplicados,receipt,1,5,18,0.70,0.22,0.08
+O2C_COLL,COL-ACT,Collection actions,Ações de cobrança,action,4,12,35,0.55,0.33,0.12
+O2C_CREDIT,CRD-CASE,Credit reviews and disputes,Revisões de crédito e disputas,case,15,45,150,0.40,0.42,0.18
+P2P_PURCH,PO-LINE,Purchase order lines,Linhas de encomenda de compra,line,3,8,25,0.60,0.30,0.10
+P2P_ONBOARD,SOB-REQ,Supplier onboarding requests,Pedidos de integração de fornecedores,request,20,60,180,0.45,0.40,0.15
+P2P_AP,AP-INV,Supplier invoices,Faturas de fornecedores,invoice,2,7,22,0.65,0.25,0.10
+P2P_TE,TE-CLM,Expense claims,Pedidos de reembolso,claim,3,10,30,0.65,0.27,0.08
+P2P_PAY,PAY-QRY,Payments and supplier queries,Pagamentos e pedidos de fornecedores,item,3,12,40,0.55,0.33,0.12
+TRE,TRE-ITM,Treasury items,Operações de tesouraria,item,5,20,60,0.50,0.35,0.15
+R2R_GL,GL-JE,Journals and reconciliations,Lançamentos e reconciliações,item,8,30,120,0.45,0.38,0.17
+R2R_ICO,ICO-PAIR,Intercompany items,Movimentos intragrupo,item,8,30,120,0.40,0.40,0.20
+R2R_FA,FA-AST,Asset and lease events,Eventos de ativos e locações,event,6,25,90,0.50,0.35,0.15
+R2R_REP,REP-PCK,Reporting schedules,Mapas de reporte,schedule,20,75,240,0.35,0.45,0.20
+R2R_TAX,TAX-RET,Tax returns and schedules,Declarações e mapas fiscais,return,30,120,360,0.35,0.45,0.20
+H2R_PAYROLL,PRL-SLP,Payslips and payroll changes,Recibos e alterações salariais,item,2,8,30,0.65,0.27,0.08
+H2R_ADMIN,HRA-REQ,HR administration requests,Pedidos de administração de pessoal,request,6,20,60,0.55,0.35,0.10
+H2R_RECRUIT,REC-VAC,Vacancy sourcing tasks,Tarefas de recrutamento,task,20,60,180,0.40,0.42,0.18
+H2R_ONBOARD,ONB-JNR,Joiner and learning tasks,Tarefas de acolhimento e formação,task,10,35,90,0.50,0.38,0.12
+IT_SD,SD-TKT,Service desk tickets,Tickets de service desk,ticket,6,20,60,0.55,0.33,0.12
+IT_IAM,IAM-REQ,Access requests,Pedidos de acesso,request,4,15,45,0.60,0.30,0.10
+IT_ERP,ERP-INC,ERP incidents and changes,Incidentes e alterações ERP,item,30,120,480,0.35,0.45,0.20
+IT_DATA,DAT-REQ,Data requests and pipeline fixes,Pedidos de dados e correções,item,30,120,480,0.35,0.45,0.20
+LEG_CONTRACT,CON-REV,Contract reviews,Revisões de contratos,contract,30,120,420,0.40,0.40,0.20
+LEG_TENDER,TND-DOC,Tender document reviews,Revisões de peças de concurso,document,45,180,600,0.30,0.45,0.25
+LEG_REG,REG-CASE,Regulatory cases and labelling checks,Casos regulamentares e rotulagem,case,15,60,240,0.45,0.40,0.15
+MDM,MDM-REC,Master data records,Registos de dados mestre,record,4,12,40,0.60,0.30,0.10
+SCM_TRANSPORT,TRP-SHP,Shipments planned,Remessas planeadas,shipment,4,15,45,0.55,0.33,0.12
+SCM_FREIGHT_AUDIT,FRA-INV,Freight invoices audited,Faturas de frete auditadas,invoice,3,10,35,0.60,0.30,0.10
+SCM_TRADE,TCD-CHK,Classifications and compliance checks,Classificações e verificações,check,10,35,120,0.45,0.40,0.15
+SITE_LEAD,SITE-REV,Operations reviews,Revisões operacionais,review,20,60,180,0.35,0.45,0.20
+MAINT,MNT-WO,Maintenance work orders,Ordens de manutenção,work order,20,60,240,0.45,0.40,0.15
+HSE,HSE-ACT,Safety inspections and actions,Inspeções e ações de segurança,action,15,45,150,0.45,0.40,0.15
+QUALITY,QRA-CASE,Quality cases and audits,Casos e auditorias de qualidade,case,20,75,240,0.40,0.42,0.18
+WH_RECEIVING,RCV-LIN,Lines received,Linhas recebidas,line,1.09,2.45,6.8,0.65,0.27,0.08
+WH_QC,QC-LOT,Lots inspected,Lotes inspecionados,lot,6,20,60,0.55,0.33,0.12
+WH_PUTAWAY,PUT-PAL,Pallets put away,Paletes arrumadas,pallet,3.93,6.55,13.1,0.65,0.27,0.08
+WH_INVENTORY,INV-CNT,Locations counted and adjustments,Localizações contadas e ajustes,location,2,6,20,0.65,0.27,0.08
+WH_COLD,CLD-LIN,Cold chain lines handled,Linhas de frio tratadas,line,0.9,2,5,0.60,0.30,0.10
+WH_PICK,PIC-LIN,Lines picked,Linhas preparadas,line,0.58,1.15,2.88,0.70,0.24,0.06
+WH_PACK,PAC-ORD,Orders packed,Encomendas embaladas,order,1.74,3.48,9.28,0.65,0.27,0.08
+WH_DISPATCH,DSP-LOD,Loads dispatched,Cargas expedidas,load,15,35,80,0.55,0.35,0.10
+WH_DOCK,DCK-SLT,Dock slots and carrier issues,Janelas de cais e ocorrências,slot,4,12,40,0.60,0.30,0.10
+WH_RETURNS,RET-RTN,Returns processed,Devoluções tratadas,return,6,18,60,0.55,0.33,0.12
+CUSTOMS_OPS,CUS-DEC,Customs declarations,Declarações aduaneiras,declaration,15,40,120,0.45,0.40,0.15
+EXPORT_DOCS,EXD-FIL,Export files,Processos de exportação,file,15,45,150,0.45,0.40,0.15
+PLANNING,PLN-SKU,SKU planning reviews,Revisões de planeamento por artigo,sku,2,8,30,0.60,0.30,0.10

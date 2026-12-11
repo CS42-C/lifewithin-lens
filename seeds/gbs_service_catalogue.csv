@@ -1,0 +1,49 @@
+service_code,team_code,process,name_en,name_pt,driver_en,driver_pt,unit_rate_eur,ic_markup_pct,sla_metric_code,entity_scope,driver_kind,qty_factor
+SVC-GBS-01,MAI-GBS-LDR,GOV,Service governance and relationship management,Governação de serviços e gestão da relação,entity month,entidade por mês,2499.08,5,GBSL-SLA,all,flat,1
+SVC-GBS-02,MAI-GBS-PEX,GOV,Automation and process improvement,Automação e melhoria de processos,hour delivered,hora entregue,26.14,5,PEX-PIPE,all,team_hours,1
+SVC-O2C-01,MAI-O2C-ORDS,O2C,Order entry and management (South),Registo e gestão de encomendas (Sul),sales order,encomenda de venda,2.54,5,ORD-LT,south,volume,1
+SVC-O2C-02,MAI-O2C-ORDN,O2C,Order entry and management (North),Registo e gestão de encomendas (Norte),sales order,encomenda de venda,2.89,5,ORD-LT,north,volume,1
+SVC-O2C-03,MAI-O2C-BIL,O2C,Invoicing and credit notes,Faturação e notas de crédito,document issued,documento emitido,0.33,5,BIL-OT,all,volume,1
+SVC-O2C-04,MAI-O2C-CAP,O2C,Cash application,Aplicação de recebimentos,receipt applied,recebimento aplicado,0.23,5,CAP-AUTO,all,volume,1
+SVC-O2C-05,MAI-O2C-COLS,O2C,Collections (South),Cobranças (Sul),active customer account month,conta de cliente ativa por mês,3.65,5,COL-CEI,south,per_entity,900
+SVC-O2C-06,MAI-O2C-COLN,O2C,Collections (North),Cobranças (Norte),active customer account month,conta de cliente ativa por mês,4.04,5,COL-CEI,north,per_entity,900
+SVC-O2C-07,MAI-O2C-CRD,O2C,Dispute resolution,Resolução de disputas,dispute handled,disputa tratada,10.76,5,CRD-DISP,all,volume,0.6
+SVC-O2C-08,MAI-O2C-CRD,O2C,Credit reviews,Revisões de crédito,credit review,revisão de crédito,17.30,5,CRD-BLK,all,volume,0.4
+SVC-P2P-01,MAI-P2P-PO,P2P,Purchase order processing,Processamento de encomendas de compra,PO line,linha de encomenda de compra,0.92,5,PO-CYCLE,all,volume,1
+SVC-P2P-02,MAI-P2P-SOB,P2P,Supplier onboarding,Integração de fornecedores,supplier onboarded,fornecedor integrado,24.99,5,SOB-CYCLE,all,volume,1
+SVC-P2P-03,MAI-P2P-APS,P2P,Supplier invoice processing (South),Processamento de faturas de fornecedores (Sul),invoice posted,fatura contabilizada,1.77,5,AP-CYCLE,south,volume,1
+SVC-P2P-04,MAI-P2P-APN,P2P,Supplier invoice processing (North),Processamento de faturas de fornecedores (Norte),invoice posted,fatura contabilizada,1.97,5,AP-CYCLE,north,volume,1
+SVC-P2P-05,MAI-P2P-TE,P2P,Travel and expense processing,Processamento de despesas de deslocação,claim processed,pedido processado,2.50,5,TE-CYCLE,all,volume,1
+SVC-P2P-06,MAI-P2P-PAY,P2P,Payment execution,Execução de pagamentos,payment released,pagamento emitido,0.34,5,PAY-RUN,all,volume,6
+SVC-P2P-07,MAI-P2P-PAY,P2P,Supplier helpdesk,Apoio a fornecedores,supplier query,pedido de fornecedor,2.69,5,PAY-HELP,all,volume,0.4
+SVC-TRE-01,MAI-TRE-CSH,TRE,Cash positioning and bank reconciliation,Posição de caixa e reconciliação bancária,bank account month,conta bancária por mês,21.14,5,TRE-RECON,all,per_entity,8
+SVC-TRE-02,MAI-TRE-PRC,TRE,Payment run control,Controlo de execução de pagamentos,payment run,execução de pagamentos,46.14,5,TRE-STP,all,per_entity,12
+SVC-R2R-01,MAI-R2R-GLS,R2R,Ledger close (South),Fecho contabilístico (Sul),entity close,fecho de entidade,5574.86,5,GL-CLOSE,south,flat,1
+SVC-R2R-02,MAI-R2R-GLN,R2R,Ledger close (North),Fecho contabilístico (Norte),entity close,fecho de entidade,5959.34,5,GL-CLOSE,north,flat,1
+SVC-R2R-03,MAI-R2R-ICO,R2R,Intercompany accounting,Contabilidade intragrupo,counterparty pair month,par de contrapartes por mês,146.10,5,ICO-MATCH,all,per_entity,8
+SVC-R2R-04,MAI-R2R-FA,R2R,Fixed asset accounting,Contabilidade de ativos fixos,asset month,ativo por mês,0.81,5,FA-CAPEX,all,per_entity,2500
+SVC-R2R-05,MAI-R2R-FA,R2R,Lease accounting,Contabilidade de locações,lease contract month,contrato de locação por mês,6.92,5,FA-LEASE,all,per_entity,60
+SVC-R2R-06,MAI-R2R-REP,R2R,Group reporting pack,Pack de reporte de grupo,reporting pack,pack de reporte,1230.32,5,REP-ONTIME,all,flat,1
+SVC-R2R-07,MAI-R2R-TAX,R2R,VAT returns,Declarações de IVA,VAT return,declaração de IVA,365.25,5,TAX-VAT,all,flat,1
+SVC-R2R-08,MAI-R2R-TAX,R2R,Intrastat declarations,Declarações Intrastat,declaration,declaração,161.48,5,TAX-INTRA,all,flat,2
+SVC-H2R-01,MAI-H2R-PRLS,H2R,Payroll (South),Processamento salarial (Sul),payslip,recibo de vencimento,5.19,5,PRL-ACC,south,per_headcount,100
+SVC-H2R-02,MAI-H2R-PRLN,H2R,Payroll (North),Processamento salarial (Norte),payslip,recibo de vencimento,5.96,5,PRL-ACC,north,per_headcount,100
+SVC-H2R-03,MAI-H2R-HRA,H2R,HR administration,Administração de pessoal,HR case,caso de RH,8.46,5,HRA-CYCLE,all,volume,1
+SVC-H2R-04,MAI-H2R-REC,H2R,Recruitment sourcing,Recrutamento,hire,contratação,692.05,5,REC-TTH,all,volume,0.033
+SVC-H2R-05,MAI-H2R-ONB,H2R,Onboarding and learning administration,Acolhimento e gestão da formação,new joiner,novo colaborador,92.27,5,ONB-READY,all,volume,0.12
+SVC-ITS-01,MAI-ITS-SD,ITS,Service desk,Service desk,ticket,ticket,7.31,5,SD-FCR,all,volume,1
+SVC-ITS-02,MAI-ITS-IAM,ITS,Identity and access management,Gestão de identidades e acessos,access request,pedido de acesso,4.22,5,IAM-PROV,all,volume,1
+SVC-ITS-03,MAI-ITS-ERP,ITS,ERP application support,Suporte aplicacional ERP,named user month,utilizador por mês,9.22,5,ERP-AVAIL,all,per_headcount,70
+SVC-ITS-04,MAI-ITS-ERP,ITS,ERP change delivery,Entrega de alterações ERP,change request,pedido de alteração,365.25,5,ERP-CHG,all,volume,0.25
+SVC-ITS-05,MAI-ITS-DAT,ITS,Data and BI platform,Plataforma de dados e BI,report user month,utilizador de relatórios por mês,2.31,5,DAT-REFRESH,all,per_headcount,30
+SVC-LEG-01,MAI-LEG-CON,LEG,Contract drafting and review,Redação e revisão de contratos,contract,contrato,61.51,5,CON-CYCLE,all,volume,1
+SVC-LEG-02,MAI-LEG-TND,LEG,Tender document support,Apoio a peças de concurso,tender,concurso,538.27,5,TND-ONTIME,all,volume,0.1
+SVC-LEG-03,MAI-LEG-REG,LEG,Vigilance case handling,Tratamento de casos de vigilância,vigilance case,caso de vigilância,80.74,5,REG-VIG,all,volume,0.3
+SVC-LEG-04,MAI-LEG-REG,LEG,Labelling checks,Verificações de rotulagem,labelling check,verificação de rotulagem,17.30,5,REG-LABEL,all,volume,0.7
+SVC-MDM-01,MAI-MDM-CUS,MDM,Customer master data,Dados mestre de clientes,record created or changed,registo criado ou alterado,5.39,5,MDM-CYCLE,all,volume,1
+SVC-MDM-02,MAI-MDM-SUP,MDM,Supplier master data,Dados mestre de fornecedores,record created or changed,registo criado ou alterado,6.92,5,MDM-CYCLE,all,volume,1
+SVC-MDM-03,MAI-MDM-MAT,MDM,Material master data,Dados mestre de materiais,record created or changed,registo criado ou alterado,6.16,5,MDM-QUAL,all,volume,1
+SVC-SCM-01,MAI-SCM-TRP,SCM,Transport planning and carrier management,Planeamento de transportes e gestão de transportadoras,shipment planned,remessa planeada,3.46,5,TRP-OTD,all,volume,1
+SVC-SCM-02,MAI-SCM-FRA,SCM,Freight audit,Auditoria de fretes,freight invoice audited,fatura de frete auditada,1.23,5,FRA-AUDIT,all,volume,1
+SVC-SCM-03,MAI-SCM-TCD,SCM,Tariff classification,Classificação pautal,classification,classificação,14.61,5,TCD-CLASS,all,volume,0.5
+SVC-SCM-04,MAI-SCM-TCD,SCM,Pre-clearance compliance check,Verificação de conformidade pré-desalfandegamento,declaration checked,declaração verificada,9.22,5,TCD-CYCLE,all,volume,0.5

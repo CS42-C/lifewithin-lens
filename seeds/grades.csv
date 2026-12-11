@@ -1,0 +1,10 @@
+grade,grade_order,band_en,band_pt,min_annual_eur,max_annual_eur
+G1,1,Operational,Operacional,13000,15500
+G2,2,Associate,Associado,15000,18500
+G3,3,Professional,Profissional,17500,23500
+G4,4,Senior professional,Profissional sénior,21000,29000
+G5,5,Expert and team lead,Especialista e team lead,26000,36000
+G6,6,Senior lead and manager,Senior lead e gestor,33000,47000
+G7,7,Head of department,Responsável de departamento,44000,62000
+G8,8,Director,Diretor,60000,88000
+G9,9,Executive,Executivo,85000,135000

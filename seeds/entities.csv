@@ -1,0 +1,10 @@
+entity_code,legal_name,country_code,country_name,city,functional_currency,depth,product_sales_fy2025_eur_m,services_income_fy2025_eur_m,headcount_fy2025,served_by_maia_since,lat,lon
+PT01,LifeWithin Portugal S.A.,PT,Portugal,Maia,EUR,full,254,13.1,588,2015-09-01,41.2357,-8.6199
+ES01,LifeWithin Iberia S.L.,ES,Spain,Madrid,EUR,summary,410,0,612,2016-04-01,40.4168,-3.7038
+FR01,LifeWithin France SAS,FR,France,Lyon,EUR,summary,390,0,566,2017-01-01,45.7640,4.8357
+DE01,LifeWithin Deutschland GmbH,DE,Germany,Frankfurt am Main,EUR,summary,450,0,641,2018-01-01,50.1109,8.6821
+IT01,LifeWithin Italia S.r.l.,IT,Italy,Milan,EUR,summary,280,0,418,2017-07-01,45.4642,9.1900
+NL01,LifeWithin Nederland B.V.,NL,Netherlands,Utrecht,EUR,summary,170,0,243,2019-01-01,52.0907,5.1214
+BE01,LifeWithin Belgium SRL,BE,Belgium,Mechelen,EUR,summary,120,0,172,2019-01-01,51.0259,4.4776
+PL01,LifeWithin Polska sp. z o.o.,PL,Poland,Wroclaw,PLN,summary,90,0,151,2020-07-01,51.1079,17.0385
+SE01,LifeWithin Sverige AB,SE,Sweden,Gothenburg,SEK,summary,70,0,108,2025-04-01,57.7089,11.9746
