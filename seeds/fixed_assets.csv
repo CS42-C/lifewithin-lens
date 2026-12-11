@@ -1,0 +1,30 @@
+asset_id,name_en,name_pt,account_code,cost_centre_team,acquisition_date,cost_eur,useful_life_months,in_budget,story_id
+FA-001,Pallet racking Matosinhos phase 1,Estantaria Matosinhos fase 1,4331,MAT-STO-PUT,2012-05-01,2400000,240,1,
+FA-002,Pallet racking Matosinhos phase 2,Estantaria Matosinhos fase 2,4331,MAT-STO-PUT,2018-03-01,1300000,240,1,
+FA-003,Cold rooms 2 to 8 C,Câmaras frigoríficas 2 a 8 C,4331,MAT-CLD-CLD,2016-06-01,950000,180,1,
+FA-004,Freezer room minus 20 C,Câmara de congelação menos 20 C,4331,MAT-CLD-CLD,2019-09-01,420000,180,1,
+FA-005,Reach trucks fleet,Frota de empilhadores retráteis,4331,MAT-STO-PUT,2021-02-01,640000,96,1,
+FA-006,Counterbalance forklifts,Empilhadores contrapesados,4331,MAT-INB-RCV,2020-05-01,310000,96,1,
+FA-007,Dock levellers and doors,Niveladores e portas de cais,4331,MAT-DSP-DSP,2014-04-01,380000,180,1,
+FA-008,Packing benches and scales,Bancadas de embalagem e balanças,4331,MAT-PCK-PAC,2022-01-01,210000,96,1,
+FA-009,Yard tractor,Trator de parque,4341,MAT-OPS-LDR,2022-07-01,95000,60,1,
+FA-010,Warehouse scanners and printers,Leitores e impressoras de armazém,4351,MAT-OPS-ENG,2023-03-01,260000,48,1,
+FA-011,Maia campus office fit-out,Remodelação de escritórios Maia,4351,MAI-FAC-WPL,2019-01-01,1450000,120,1,
+FA-012,Maia meeting rooms and AV,Salas de reunião e audiovisual Maia,4351,MAI-FAC-WPL,2023-06-01,240000,60,1,
+FA-013,Laptops refresh 2023,Renovação de portáteis 2023,4351,MAI-ITS-SD,2023-09-01,520000,48,1,
+FA-014,Laptops refresh 2024,Renovação de portáteis 2024,4351,MAI-ITS-SD,2024-09-01,380000,48,1,
+FA-015,Network and Wi-Fi,Rede e Wi-Fi,4351,MAI-ITS-SD,2022-04-01,310000,60,1,
+FA-016,WMS implementation,Implementação do WMS,4421,MAI-ITS-ERP,2021-10-01,1150000,60,1,
+FA-017,ERP rollout to Maia services centre,Implementação do ERP no centro de serviços,4421,MAI-ITS-ERP,2020-01-01,2100000,84,1,
+FA-018,Invoice capture and workflow,Captura e workflow de faturas,4421,MAI-GBS-PEX,2023-05-01,420000,48,1,
+FA-019,Data platform,Plataforma de dados,4421,MAI-ITS-DAT,2024-02-01,560000,48,1,
+FA-020,Racking extension aisle 14,Extensão de estantaria corredor 14,4331,MAT-STO-PUT,2025-04-15,280000,240,1,
+FA-021,Laptops refresh 2025,Renovação de portáteis 2025,4351,MAI-ITS-SD,2025-09-15,410000,48,1,
+FA-022,Nordic onboarding ERP template,Modelo ERP para entrada da Suécia,4421,MAI-ITS-ERP,2025-04-01,310000,48,1,
+FA-023,Forklift replacements,Substituição de empilhadores,4331,MAT-INB-RCV,2025-07-01,190000,96,1,
+FA-024,ERP upgrade release 2026,Atualização do ERP 2026,4421,MAI-ITS-ERP,2026-04-13,640000,48,1,S10
+FA-025,Cold room compressor replacement,Substituição de compressor da câmara de frio,4331,MAT-CLD-CLD,2026-09-08,180000,120,0,S12
+FA-026,Pick-to-light system,Sistema pick-to-light,4331,MAT-PCK-PIC,2026-09-28,1250000,96,1,S13
+FA-027,Laptops refresh 2026,Renovação de portáteis 2026,4351,MAI-ITS-SD,2026-09-15,430000,48,1,
+FA-028,Learning academy platform,Plataforma da academia de formação,4421,MAI-H2R-ONB,2026-02-02,120000,36,0,S15
+FA-029,Dock door automation,Automatização de portas de cais,4331,MAT-DSP-DSP,2026-11-16,160000,120,1,

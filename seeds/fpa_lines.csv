@@ -1,0 +1,38 @@
+line_code,name_en,name_pt,parent_code,statement,sort_order,is_calculated,sign
+REV,Revenue,Rendimentos,,PL,100,0,1
+REV_PROD,Product sales,Vendas de mercadorias,REV,PL,110,0,1
+REV_SVC,Services income from group entities,Prestações de serviços a empresas do grupo,REV,PL,120,0,1
+REV_OTH,Other operating income,Outros rendimentos operacionais,REV,PL,130,0,1
+COGS,Cost of goods sold,Custo das mercadorias vendidas,,PL,200,0,-1
+COGS_PUR,Purchase cost,Custo de compra,COGS,PL,210,0,-1
+COGS_DUTY,Customs duties,Direitos aduaneiros,COGS,PL,220,0,-1
+COGS_FRT_IN,Inbound freight,Fretes de compra,COGS,PL,230,0,-1
+COGS_PROV,Inventory provisions and write-offs,Imparidades e abates de inventário,COGS,PL,240,0,-1
+GM,Gross margin,Margem bruta,,PL,300,1,1
+OPEX,Operating expenses,Gastos operacionais,,PL,400,0,-1
+OPEX_PERS,Personnel,Pessoal,OPEX,PL,410,0,-1
+OPEX_LOG,Outbound logistics,Logística de distribuição,OPEX,PL,420,0,-1
+OPEX_FAC,Facilities and energy,Instalações e energia,OPEX,PL,430,0,-1
+OPEX_IT,IT and communications,TI e comunicações,OPEX,PL,440,0,-1
+OPEX_PROF,Professional fees,Honorários e serviços especializados,OPEX,PL,450,0,-1
+OPEX_TRV,Travel,Deslocações,OPEX,PL,460,0,-1
+OPEX_OTH,Other operating expenses,Outros gastos operacionais,OPEX,PL,470,0,-1
+OPEX_GRP,Group royalties and management fees,Royalties e taxas de gestão do grupo,OPEX,PL,475,0,-1
+ALLOC,Internal service allocations,Imputações internas de serviços,,PL,480,0,-1
+EBITDA,EBITDA,EBITDA,,PL,500,1,1
+DA,Depreciation and amortisation,Depreciações e amortizações,,PL,600,0,-1
+EBIT,EBIT,EBIT,,PL,700,1,1
+FIN,Net finance result,Resultado financeiro,,PL,800,0,1
+EBT,Profit before tax,Resultado antes de impostos,,PL,900,1,1
+TAX_IT,Income tax,Imposto sobre o rendimento,,PL,950,0,-1
+NI,Net income,Resultado líquido,,PL,999,1,1
+BS_CASH,Cash and bank,Caixa e depósitos bancários,,BS,1100,0,1
+BS_AR,Trade receivables,Clientes,,BS,1200,0,1
+BS_INV,Inventory,Inventários,,BS,1300,0,1
+BS_FA,Fixed assets,Ativos fixos,,BS,1400,0,1
+BS_OTH_A,Other assets,Outros ativos,,BS,1500,0,1
+BS_AP,Trade payables,Fornecedores,,BS,2100,0,-1
+BS_EMP,Employee payables,Pessoal,,BS,2200,0,-1
+BS_TAX,Tax and social security,Estado e outros entes públicos,,BS,2300,0,-1
+BS_OTH_L,Other liabilities and accruals,Outros passivos e acréscimos,,BS,2400,0,-1
+BS_EQ,Equity,Capital próprio,,BS,2900,0,-1

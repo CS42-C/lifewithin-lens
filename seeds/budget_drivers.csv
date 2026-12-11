@@ -1,0 +1,28 @@
+fiscal_year,driver_code,scope,value,note_en
+2025,revenue_vs_base_pct,PUB,-1.0,Budget set before FY2025 slightly below the outturn
+2025,revenue_vs_base_pct,PRV,-1.5,
+2025,revenue_vs_base_pct,ACA,-1.0,
+2025,revenue_vs_base_pct,EXP,-2.0,
+2025,fx_rate_usd,all,1.06,
+2025,pay_increase_pct,all,0.0,FY2025 salaries are the base year
+2025,opex_inflation_pct,all,0.0,
+2025,duty_suspension_assumed,all,1,
+2025,services_volume_change_pct,all,-2.0,
+2026,revenue_growth_pct,PUB,4.0,Growth on the FY2025 outturn
+2026,revenue_growth_pct,PRV,6.0,
+2026,revenue_growth_pct,ACA,4.0,
+2026,revenue_growth_pct,EXP,8.0,
+2026,fx_rate_usd,all,1.08,
+2026,pay_increase_pct,all,3.0,Actual increase granted was 3.5%
+2026,opex_inflation_pct,all,2.5,
+2026,duty_suspension_assumed,all,1,The July 2026 expiry was not in the budget (S03)
+2026,services_volume_change_pct,all,0.0,
+2027,revenue_growth_pct,PUB,3.5,Draft budget on the FY2026 outturn
+2027,revenue_growth_pct,PRV,5.0,
+2027,revenue_growth_pct,ACA,4.0,
+2027,revenue_growth_pct,EXP,7.0,
+2027,fx_rate_usd,all,1.12,
+2027,pay_increase_pct,all,3.0,
+2027,opex_inflation_pct,all,2.5,
+2027,duty_suspension_assumed,all,0,Duty now in the base
+2027,services_volume_change_pct,all,1.0,
