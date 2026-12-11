@@ -1,7 +1,6 @@
 # LifeWithin Lens
 
 **Every team, every person, every euro.**
-*Cada equipa, cada pessoa, cada euro.*
 
 LifeWithin Lens follows one company from a map of Europe down to a single person at a single desk, and shows the work, the performance and the money at every level on the way.
 
